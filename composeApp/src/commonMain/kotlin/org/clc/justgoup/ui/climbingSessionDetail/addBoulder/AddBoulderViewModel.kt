@@ -63,8 +63,7 @@ class AddBoulderViewModel(
 
         viewModelScope.launch {
             climbingSessionRepository.addBoulderToSession(sessionId, command)
+            onBoulderAdded(sessionId)
         }
-
-        onBoulderAdded(sessionId)
     }
 }

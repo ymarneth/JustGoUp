@@ -26,6 +26,8 @@ import org.clc.justgoup.boulder.toDisplayString
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.climbingSession.GymStats
 import org.clc.justgoup.climbingSession.GymTrend
+import org.clc.justgoup.points.ScoringEngine
+import org.clc.justgoup.points.formatPoints
 import org.clc.justgoup.ui.theme.BoulderTheme
 import org.clc.justgoup.ui.theme.components.StatBar
 import org.koin.compose.koinInject
@@ -33,9 +35,11 @@ import org.koin.compose.koinInject
 @Composable
 fun StatsScreen() {
     val repository = koinInject<ClimbingSessionRepository>()
-    val viewModel = remember { StatsViewModel(repository) }
+    val scoringEngine = koinInject<ScoringEngine>()
+    val viewModel = remember { StatsViewModel(repository, scoringEngine) }
 
     val gymStats by viewModel.gymStats.collectAsState()
+    val totalPoints by viewModel.totalPoints.collectAsState()
     val isLoading by viewModel.isLoading.collectAsState()
 
     Column(modifier = Modifier.fillMaxWidth()) {
@@ -44,6 +48,15 @@ fun StatsScreen() {
             style = BoulderTheme.typography.titleMedium,
             color = BoulderTheme.colors.textPrimary
         )
+
+        totalPoints?.let { points ->
+            Spacer(Modifier.height(BoulderTheme.spacing.small.dp))
+            Text(
+                text = "${formatPoints(points)} pts",
+                style = BoulderTheme.typography.titleLarge,
+                color = BoulderTheme.colors.primary
+            )
+        }
 
         Spacer(Modifier.height(BoulderTheme.spacing.medium.dp))
 

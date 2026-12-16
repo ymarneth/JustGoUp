@@ -205,6 +205,43 @@ internal class Database(
         queries.deleteBoulderById(boulderId)
     }
 
+    internal suspend fun getScoringState(): Scoring_state? = withContext(Dispatchers.IO) {
+        queries.getScoringState().executeAsOneOrNull()
+    }
+
+    internal suspend fun saveScoringState(
+        theta: Double,
+        totalPoints: Double,
+        completedSessions: Int,
+        scoringVersion: String,
+        configFingerprint: String?,
+    ) = withContext(Dispatchers.IO) {
+        queries.saveScoringState(
+            theta = theta,
+            totalPoints = totalPoints,
+            completedSessions = completedSessions.toLong(),
+            scoringVersion = scoringVersion,
+            configFingerprint = configFingerprint,
+        )
+    }
+
+    internal suspend fun clearScoringState() = withContext(Dispatchers.IO) {
+        queries.clearScoringState()
+    }
+
+    internal suspend fun getAllBoulderPoints(): Map<String, Double> = withContext(Dispatchers.IO) {
+        queries.getAllBoulderPoints().executeAsList().associate { it.boulderId to it.points }
+    }
+
+    internal suspend fun saveBoulderPoints(points: Map<String, Double>) = withContext(Dispatchers.IO) {
+        queries.transaction {
+            queries.clearBoulderPoints()
+            points.forEach { (boulderId, value) ->
+                queries.saveBoulderPoints(boulderId = boulderId, points = value)
+            }
+        }
+    }
+
     private fun mapSessionsWithBoulders(
         rows: List<SessionWithBoulderRow>
     ): List<ClimbingSession> {

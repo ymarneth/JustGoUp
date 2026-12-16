@@ -20,12 +20,14 @@ import androidx.compose.ui.unit.dp
 import org.clc.justgoup.boulder.Boulder
 import org.clc.justgoup.boulder.toColor
 import org.clc.justgoup.boulder.toDisplayString
+import org.clc.justgoup.points.formatPoints
 import org.clc.justgoup.ui.helpers.asShortDateTime
 import org.clc.justgoup.ui.theme.BoulderTheme
 
 @Composable
 fun BoulderCard(
     boulder: Boulder,
+    points: Double? = null,
     modifier: Modifier = Modifier
 ) {
     val cardColor = boulder.color?.toColor()?.copy(alpha = 0.1f) ?: BoulderTheme.colors.surface
@@ -76,6 +78,14 @@ fun BoulderCard(
                 style = BoulderTheme.typography.body,
                 color = BoulderTheme.colors.textPrimary
             )
+
+            if (points != null) {
+                Text(
+                    text = "${formatPoints(points)} pts",
+                    style = BoulderTheme.typography.body,
+                    color = BoulderTheme.colors.primary
+                )
+            }
 
             Text(
                 text = boulder.createdAt.asShortDateTime(),

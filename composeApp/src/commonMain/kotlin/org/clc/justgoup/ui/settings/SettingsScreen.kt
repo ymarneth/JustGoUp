@@ -29,6 +29,8 @@ import kotlinx.coroutines.launch
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
+import org.clc.justgoup.points.ScoringEngine
+import org.clc.justgoup.points.formatPoints
 import org.koin.compose.koinInject
 import org.clc.justgoup.export.rememberBackupExporter
 import org.clc.justgoup.export.rememberBackupImporter
@@ -47,7 +49,8 @@ fun SettingsScreen(
     onBack: () -> Unit
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
-    val viewModel = remember { SettingsViewModel(repository) }
+    val scoringEngine = koinInject<ScoringEngine>()
+    val viewModel = remember { SettingsViewModel(repository, scoringEngine) }
     val scope = rememberCoroutineScope()
     val scrollState = rememberScrollState()
 
@@ -162,6 +165,19 @@ fun SettingsScreen(
                 modifier = Modifier.weight(1f)
             )
         }
+
+        Spacer(Modifier.height(BoulderTheme.spacing.medium.dp))
+
+        BoulderButton(
+            text = "Recalculate Points",
+            onClick = {
+                scope.launch {
+                    val total = viewModel.recalculatePoints()
+                    statusMessage = "Recalculated: ${formatPoints(total)} pts"
+                }
+            },
+            modifier = Modifier.fillMaxWidth()
+        )
 
         statusMessage?.let { message ->
             Spacer(Modifier.height(BoulderTheme.spacing.small.dp))

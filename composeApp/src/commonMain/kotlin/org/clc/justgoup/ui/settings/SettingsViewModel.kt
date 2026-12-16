@@ -11,12 +11,18 @@ import org.clc.justgoup.export.BACKUP_FORMAT_VERSION
 import org.clc.justgoup.export.BackupPayload
 import org.clc.justgoup.export.toBackup
 import org.clc.justgoup.export.toDomain
+import org.clc.justgoup.points.ScoringEngine
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
 
 class SettingsViewModel(
-    private val repository: ClimbingSessionRepository
+    private val repository: ClimbingSessionRepository,
+    private val scoringEngine: ScoringEngine
 ) : ViewModel() {
+
+    /** Force a full recalculation of points from the complete session history. */
+    suspend fun recalculatePoints(): Double =
+        scoringEngine.recalculate(repository.exportAllSessions()).totalPoints
 
     @OptIn(ExperimentalTime::class)
     suspend fun exportToJson(): String {

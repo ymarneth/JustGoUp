@@ -7,18 +7,19 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import org.clc.justgoup.climbingSession.ClimbingSession
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
-import org.clc.justgoup.climbingSession.SessionStats
-import org.clc.justgoup.climbingSession.computeSessionStats
+import org.clc.justgoup.points.ProgressionResult
+import org.clc.justgoup.points.ScoringEngine
 
 class SessionDetailViewModel(
     private val climbingSessionRepository: ClimbingSessionRepository,
+    private val scoringEngine: ScoringEngine,
     private val sessionId: String
 ) : ViewModel() {
     private val _session = MutableStateFlow<ClimbingSession?>(null)
     val session: StateFlow<ClimbingSession?> = _session
 
-    private val _sessionStats = MutableStateFlow<SessionStats?>(null)
-    val sessionStats: StateFlow<SessionStats?> = _sessionStats
+    private val _progression = MutableStateFlow(ProgressionResult.EMPTY)
+    val progression: StateFlow<ProgressionResult> = _progression
 
     init {
         viewModelScope.launch {
@@ -34,11 +35,10 @@ class SessionDetailViewModel(
     }
 
     private suspend fun refreshSession() {
-        val current = climbingSessionRepository.getSessionById(sessionId) ?: return
-        _session.value = current
+        // Render the visible session first; points can catch up after the full-history load.
+        _session.value = climbingSessionRepository.getSessionById(sessionId)
 
-        val otherSessionsAtSameGym = climbingSessionRepository.exportAllSessions()
-            .filter { it.id != current.id && it.location.trim() == current.location.trim() }
-        _sessionStats.value = computeSessionStats(current, otherSessionsAtSameGym)
+        val allSessions = climbingSessionRepository.exportAllSessions()
+        _progression.value = scoringEngine.current(allSessions)
     }
 }

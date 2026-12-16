@@ -13,6 +13,7 @@ import org.clc.justgoup.export.BACKUP_FORMAT_VERSION
 import org.clc.justgoup.export.BackupPayload
 import org.clc.justgoup.export.toBackup
 import org.clc.justgoup.testsupport.FakeClimbingSessionRepository
+import org.clc.justgoup.testsupport.testScoringEngine
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
@@ -39,7 +40,7 @@ class SettingsViewModelTest {
     @Test
     fun `exportToJson serializes every session from the repository`() = runBlocking {
         val repository = FakeClimbingSessionRepository(sessionsToExport = listOf(sampleSession))
-        val viewModel = SettingsViewModel(repository)
+        val viewModel = SettingsViewModel(repository, testScoringEngine())
 
         val json = viewModel.exportToJson()
         val payload = Json.decodeFromString<BackupPayload>(json)
@@ -53,7 +54,7 @@ class SettingsViewModelTest {
     @Test
     fun `importFromJson restores sessions mapped back to domain objects`() = runBlocking {
         val repository = FakeClimbingSessionRepository(restoreResult = 1)
-        val viewModel = SettingsViewModel(repository)
+        val viewModel = SettingsViewModel(repository, testScoringEngine())
         val payload = BackupPayload(
             exportedAt = "2026-07-08T12:00:00",
             sessions = listOf(sampleSession.toBackup())
@@ -69,7 +70,7 @@ class SettingsViewModelTest {
     @Test
     fun `importFromJson fails on malformed json without touching the repository`() = runBlocking {
         val repository = FakeClimbingSessionRepository()
-        val viewModel = SettingsViewModel(repository)
+        val viewModel = SettingsViewModel(repository, testScoringEngine())
 
         val result = viewModel.importFromJson("not json")
 
@@ -80,7 +81,7 @@ class SettingsViewModelTest {
     @Test
     fun `importFromJson rejects a backup from a newer format version`() = runBlocking {
         val repository = FakeClimbingSessionRepository()
-        val viewModel = SettingsViewModel(repository)
+        val viewModel = SettingsViewModel(repository, testScoringEngine())
         val futureJson = """{"version":${BACKUP_FORMAT_VERSION + 1},"exportedAt":"2026-07-08T12:00:00","sessions":[]}"""
 
         val result = viewModel.importFromJson(futureJson)

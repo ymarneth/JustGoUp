@@ -52,6 +52,23 @@ class ScoringAdapter(
     fun summarize(results: List<SessionResult>): RewardSummary =
         RewardSummarizer().summarize(results.flatMap { it.rewards() })
 
+    /**
+     * Score a session and map each awarded point total back to its boulder id.
+     * The engine is id-agnostic, so resolved boulders are zipped with the engine's climbs
+     * in order. Returns null when nothing in the session is scorable.
+     */
+    fun scoreSessionByBoulder(model: ProgressionModel, session: ClimbingSession): ScoredSession? {
+        val resolved = session.boulders.sortedBy { it.createdAt }.mapNotNull { boulder ->
+            toAttemptInput(boulder)?.let { boulder.id to it }
+        }
+        if (resolved.isEmpty()) return null
+        val result = model.logSession(session.id, resolved.map { it.second })
+        val pointsByBoulder = resolved.map { it.first }
+            .zip(result.climbs.map { it.points.total })
+            .toMap()
+        return ScoredSession(session.id, result.totalPoints, pointsByBoulder)
+    }
+
     /** Convert a [Boulder] to an [AttemptInput], or null if its grade isn't in the catalog. */
     fun toAttemptInput(boulder: Boulder): AttemptInput? {
         val key = gradeLookupKey(boulder.grade) ?: return null
