@@ -20,6 +20,13 @@ class ScoringAdapter(
 ) {
     private val referenceGrades = catalog.grades
 
+    /** Predicted first-try success probability for a domain grade. */
+    fun successProbability(theta: Double, grade: Grade): Double? {
+        val key = gradeLookupKey(grade) ?: return null
+        val beta = referenceGrades[key]?.betaMid ?: return null
+        return com.justgoup.scoring.RaschModel().successProbability(theta, beta)
+    }
+
     /** Create a model, optionally restored from [savedState]. */
     fun newModel(savedState: ProgressionState? = null): ProgressionModel {
         val model = ProgressionModel(catalog, allowMixedSystems = allowMixedSystems)

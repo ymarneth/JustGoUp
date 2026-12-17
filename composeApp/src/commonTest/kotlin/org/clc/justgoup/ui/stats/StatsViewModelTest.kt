@@ -12,6 +12,7 @@ import org.clc.justgoup.climbingSession.ClimbingSession
 import org.clc.justgoup.climbingSession.computeGymStats
 import org.clc.justgoup.testsupport.FakeClimbingSessionRepository
 import org.clc.justgoup.testsupport.testSessionStorage
+import org.clc.justgoup.testsupport.testScoringEngine
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
@@ -40,7 +41,7 @@ class StatsViewModelTest {
         )
         val repository = FakeClimbingSessionRepository(sessionsToExport = sessions)
 
-        val viewModel = StatsViewModel(testSessionStorage(repository))
+        val viewModel = StatsViewModel(testSessionStorage(repository), testScoringEngine())
 
         assertEquals(computeGymStats(sessions), viewModel.gymStats.value)
         assertFalse(viewModel.isLoading.value)
@@ -48,7 +49,7 @@ class StatsViewModelTest {
 
     @Test
     fun `gym stats is empty and loading finishes when there are no sessions`() {
-        val viewModel = StatsViewModel(testSessionStorage())
+        val viewModel = StatsViewModel(testSessionStorage(), testScoringEngine())
 
         assertEquals(emptyList(), viewModel.gymStats.value)
         assertFalse(viewModel.isLoading.value)

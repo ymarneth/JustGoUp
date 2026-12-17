@@ -39,6 +39,10 @@ class ScoringEngine(
     private suspend fun adapter(): ScoringAdapter =
         cachedAdapter ?: ScoringAdapter(catalogLoader()).also { cachedAdapter = it }
 
+    /** Predicted first-try success probability for a domain grade. */
+    suspend fun successProbability(theta: Double, grade: org.clc.justgoup.boulder.Grade): Double? =
+        adapter().successProbability(theta, grade)
+
     /** Return cached points, or recalculate when the scoring config changed. */
     suspend fun current(sessions: List<ClimbingSession>): ProgressionResult {
         val fingerprint = adapter().newModel().configFingerprint
