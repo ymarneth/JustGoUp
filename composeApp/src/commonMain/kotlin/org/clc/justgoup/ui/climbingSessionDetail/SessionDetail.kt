@@ -16,8 +16,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
-import org.clc.justgoup.points.ScoringEngine
 import org.clc.justgoup.ui.theme.BoulderTheme
 import org.clc.justgoup.ui.theme.components.BoulderButton
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -36,8 +36,8 @@ fun SessionDetailScreen(
     onAddBoulder: (String) -> Unit,
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
-    val scoringEngine = koinInject<ScoringEngine>()
-    val viewModel = remember { SessionDetailViewModel(repository, scoringEngine, sessionId) }
+    val storage = koinInject<BoulderSessionStorage>()
+    val viewModel = remember { SessionDetailViewModel(repository, storage, sessionId) }
     val session by viewModel.session.collectAsState(initial = null)
     val progression by viewModel.progression.collectAsState()
 

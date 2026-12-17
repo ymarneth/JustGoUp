@@ -28,8 +28,8 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
-import org.clc.justgoup.points.ScoringEngine
 import org.clc.justgoup.points.formatPoints
 import org.koin.compose.koinInject
 import org.clc.justgoup.export.rememberBackupExporter
@@ -49,8 +49,8 @@ fun SettingsScreen(
     onBack: () -> Unit
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
-    val scoringEngine = koinInject<ScoringEngine>()
-    val viewModel = remember { SettingsViewModel(repository, scoringEngine) }
+    val storage = koinInject<BoulderSessionStorage>()
+    val viewModel = remember { SettingsViewModel(repository, storage) }
     val scope = rememberCoroutineScope()
     val scrollState = rememberScrollState()
 

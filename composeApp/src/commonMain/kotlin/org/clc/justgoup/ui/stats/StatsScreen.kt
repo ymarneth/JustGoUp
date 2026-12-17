@@ -23,10 +23,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import kotlin.math.roundToInt
 import org.clc.justgoup.boulder.toDisplayString
-import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.climbingSession.GymStats
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.GymTrend
-import org.clc.justgoup.points.ScoringEngine
 import org.clc.justgoup.points.formatPoints
 import org.clc.justgoup.ui.theme.BoulderTheme
 import org.clc.justgoup.ui.theme.components.StatBar
@@ -34,9 +33,8 @@ import org.koin.compose.koinInject
 
 @Composable
 fun StatsScreen() {
-    val repository = koinInject<ClimbingSessionRepository>()
-    val scoringEngine = koinInject<ScoringEngine>()
-    val viewModel = remember { StatsViewModel(repository, scoringEngine) }
+    val storage = koinInject<BoulderSessionStorage>()
+    val viewModel = remember { StatsViewModel(storage) }
 
     val gymStats by viewModel.gymStats.collectAsState()
     val totalPoints by viewModel.totalPoints.collectAsState()

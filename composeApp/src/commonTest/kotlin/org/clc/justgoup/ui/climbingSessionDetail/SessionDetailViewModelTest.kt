@@ -10,7 +10,7 @@ import org.clc.justgoup.boulder.Boulder
 import org.clc.justgoup.boulder.Grade
 import org.clc.justgoup.climbingSession.ClimbingSession
 import org.clc.justgoup.testsupport.FakeClimbingSessionRepository
-import org.clc.justgoup.testsupport.testScoringEngine
+import org.clc.justgoup.testsupport.testSessionStorage
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
@@ -35,7 +35,7 @@ class SessionDetailViewModelTest {
         val others = (1..3).map { session(id = "other-$it", boulders = listOf(boulder(sent = true))) }
         val repository = FakeClimbingSessionRepository(sessionsToExport = listOf(current) + others)
 
-        val viewModel = SessionDetailViewModel(repository, testScoringEngine(), "current")
+        val viewModel = SessionDetailViewModel(repository, testSessionStorage(repository), "current")
 
         assertEquals(current, viewModel.session.value)
     }
@@ -46,7 +46,7 @@ class SessionDetailViewModelTest {
         val current = session(id = "current", boulders = listOf(boulder(sent = true), doomedBoulder))
         val repository = FakeClimbingSessionRepository(sessionsToExport = listOf(current))
 
-        val viewModel = SessionDetailViewModel(repository, testScoringEngine(), "current")
+        val viewModel = SessionDetailViewModel(repository, testSessionStorage(repository), "current")
         assertEquals(2, viewModel.session.value?.totalBoulders)
 
         viewModel.deleteBoulder(doomedBoulder.id)

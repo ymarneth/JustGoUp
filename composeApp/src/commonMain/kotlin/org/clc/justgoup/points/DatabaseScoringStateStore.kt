@@ -21,7 +21,7 @@ internal class DatabaseScoringStateStore(
             ),
             result = ProgressionResult(
                 totalPoints = row.totalPoints,
-                sessionPoints = emptyMap(), // recomputed on the next recalculate; not needed for the cache check
+                sessionPoints = emptyMap(), // Rebuilt from sessions on a cache hit.
                 boulderPoints = boulderPoints,
             ),
         )
@@ -34,12 +34,7 @@ internal class DatabaseScoringStateStore(
             completedSessions = state.state.completedSessions,
             scoringVersion = state.state.scoringVersion,
             configFingerprint = state.state.configFingerprint,
+            boulderPoints = state.result.boulderPoints,
         )
-        database.saveBoulderPoints(state.result.boulderPoints)
-    }
-
-    override suspend fun clear() {
-        database.clearScoringState()
-        database.saveBoulderPoints(emptyMap())
     }
 }

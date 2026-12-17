@@ -2,22 +2,23 @@ package org.clc.justgoup.testsupport
 
 import com.justgoup.scoring.Grade
 import com.justgoup.scoring.GradeCatalog
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
+import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.points.ScoringEngine
 import org.clc.justgoup.points.ScoringState
 import org.clc.justgoup.points.ScoringStateStore
 
-/** In-memory [ScoringStateStore] for tests; starts empty (forcing a recalc). */
 internal class FakeScoringStateStore : ScoringStateStore {
     var state: ScoringState? = null
-    override suspend fun load(): ScoringState? = state
+    var failOnLoad = false
+    override suspend fun load(): ScoringState? {
+        if (failOnLoad) throw IllegalStateException("refresh failed")
+        return state
+    }
     override suspend fun save(state: ScoringState) { this.state = state }
-    override suspend fun clear() { state = null }
 }
 
-/**
- * A [ScoringEngine] backed by a minimal one-grade catalog, so ViewModel tests can construct
- * it without the Compose resource loader. Tests that don't assert on scoring get zero points.
- */
+/** Scoring engine with a minimal catalog for ViewModel tests. */
 internal fun testScoringEngine(
     store: ScoringStateStore = FakeScoringStateStore(),
 ): ScoringEngine =
@@ -37,3 +38,7 @@ internal fun testScoringEngine(
             )
         )
     }
+
+internal fun testSessionStorage(
+    repository: ClimbingSessionRepository = FakeClimbingSessionRepository(),
+): BoulderSessionStorage = BoulderSessionStorage(repository, testScoringEngine())

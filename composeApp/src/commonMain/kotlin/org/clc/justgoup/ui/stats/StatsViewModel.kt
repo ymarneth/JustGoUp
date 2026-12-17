@@ -5,14 +5,12 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
-import org.clc.justgoup.climbingSession.ClimbingSessionRepository
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.GymStats
 import org.clc.justgoup.climbingSession.computeGymStats
-import org.clc.justgoup.points.ScoringEngine
 
 class StatsViewModel(
-    private val climbingSessionRepository: ClimbingSessionRepository,
-    private val scoringEngine: ScoringEngine
+    private val storage: BoulderSessionStorage
 ) : ViewModel() {
 
     private val _gymStats = MutableStateFlow<List<GymStats>>(emptyList())
@@ -25,11 +23,17 @@ class StatsViewModel(
     val isLoading: StateFlow<Boolean> = _isLoading
 
     init {
+        viewModelScope.launch { storage.start() }
         viewModelScope.launch {
-            val sessions = climbingSessionRepository.exportAllSessions()
-            _gymStats.value = computeGymStats(sessions)
-            _totalPoints.value = scoringEngine.current(sessions).totalPoints
-            _isLoading.value = false
+            storage.isLoading.collect { _isLoading.value = it }
+        }
+        viewModelScope.launch {
+            storage.sessions.collect { sessions ->
+                _gymStats.value = computeGymStats(sessions)
+            }
+        }
+        viewModelScope.launch {
+            storage.points.collect { _totalPoints.value = it.totalPoints }
         }
     }
 }

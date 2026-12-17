@@ -11,6 +11,7 @@ import org.clc.justgoup.boulder.Grade
 import org.clc.justgoup.boulder.GradingSystem
 import org.clc.justgoup.boulder.HoldColor
 import org.clc.justgoup.boulder.VGrade
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.climbingSession.CreateBoulderCommand
 import org.clc.justgoup.preferences.GradingSystemPreference
@@ -18,6 +19,7 @@ import org.clc.justgoup.preferences.LastGradePreference
 
 class AddBoulderViewModel(
     private val climbingSessionRepository: ClimbingSessionRepository,
+    private val storage: BoulderSessionStorage,
     private val sessionId: String,
     private val gradingSystemPreference: GradingSystemPreference,
     private val lastGradePreference: LastGradePreference
@@ -62,7 +64,9 @@ class AddBoulderViewModel(
         lastGradePreference.setLastGrade(grade)
 
         viewModelScope.launch {
-            climbingSessionRepository.addBoulderToSession(sessionId, command)
+            storage.invalidateAfter {
+                climbingSessionRepository.addBoulderToSession(sessionId, command)
+            }
             onBoulderAdded(sessionId)
         }
     }

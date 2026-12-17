@@ -215,14 +215,21 @@ internal class Database(
         completedSessions: Int,
         scoringVersion: String,
         configFingerprint: String?,
+        boulderPoints: Map<String, Double>,
     ) = withContext(Dispatchers.IO) {
-        queries.saveScoringState(
-            theta = theta,
-            totalPoints = totalPoints,
-            completedSessions = completedSessions.toLong(),
-            scoringVersion = scoringVersion,
-            configFingerprint = configFingerprint,
-        )
+        queries.transaction {
+            queries.saveScoringState(
+                theta = theta,
+                totalPoints = totalPoints,
+                completedSessions = completedSessions.toLong(),
+                scoringVersion = scoringVersion,
+                configFingerprint = configFingerprint,
+            )
+            queries.clearBoulderPoints()
+            boulderPoints.forEach { (boulderId, value) ->
+                queries.saveBoulderPoints(boulderId = boulderId, points = value)
+            }
+        }
     }
 
     internal suspend fun clearScoringState() = withContext(Dispatchers.IO) {
@@ -231,15 +238,6 @@ internal class Database(
 
     internal suspend fun getAllBoulderPoints(): Map<String, Double> = withContext(Dispatchers.IO) {
         queries.getAllBoulderPoints().executeAsList().associate { it.boulderId to it.points }
-    }
-
-    internal suspend fun saveBoulderPoints(points: Map<String, Double>) = withContext(Dispatchers.IO) {
-        queries.transaction {
-            queries.clearBoulderPoints()
-            points.forEach { (boulderId, value) ->
-                queries.saveBoulderPoints(boulderId = boulderId, points = value)
-            }
-        }
     }
 
     private fun mapSessionsWithBoulders(

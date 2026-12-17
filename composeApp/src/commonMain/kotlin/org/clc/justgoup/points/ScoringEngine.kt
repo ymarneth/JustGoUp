@@ -3,14 +3,11 @@ package org.clc.justgoup.points
 import com.justgoup.scoring.ProgressionState
 import org.clc.justgoup.climbingSession.ClimbingSession
 
-/** Points awarded to one boulder and the session it belongs to, keyed by boulder id. */
 data class ScoredSession(
-    val sessionId: String,
-    val totalPoints: Double,
     val pointsByBoulder: Map<String, Double>,
 )
 
-/** Everything the UI needs: per-boulder points, per-session points, and the running total. */
+/** Total, per-session, and per-boulder points. */
 data class ProgressionResult(
     val totalPoints: Double,
     val sessionPoints: Map<String, Double>,
@@ -21,34 +18,23 @@ data class ProgressionResult(
     }
 }
 
-/**
- * Scores a climber's history by replaying every session, oldest-first, and persisting the
- * resulting [ProgressionState]. Recalculation always replays the complete history, so the result
- * stays consistent with the current sessions — no incremental state to keep in sync.
- *
- * The persisted state's config fingerprint lets [current] detect a scoring-config change and
- * recalculate; otherwise the cached points are returned without replaying.
- */
+/** Replay sessions oldest-first and cache the result. */
 class ScoringEngine(
     private val store: ScoringStateStore,
     private val catalogLoader: suspend () -> com.justgoup.scoring.GradeCatalog = ::loadGradeCatalog,
 ) {
-    // The catalog is loaded once, on first use, so DI construction stays synchronous.
+    // Load the catalog once.
     private var cachedAdapter: ScoringAdapter? = null
 
     private suspend fun adapter(): ScoringAdapter =
         cachedAdapter ?: ScoringAdapter(catalogLoader()).also { cachedAdapter = it }
 
-    /**
-     * Current points. Returns the cached result when the scoring config is unchanged, otherwise
-     * recalculates from [sessions]. Call [recalculate] after any session mutation.
-     */
+    /** Return cached points, or recalculate when the scoring config changed. */
     suspend fun current(sessions: List<ClimbingSession>): ProgressionResult {
         val fingerprint = adapter().newModel().configFingerprint
         val cached = store.load()
         return if (cached != null && cached.state.configFingerprint == fingerprint) {
-            // Cache hit: per-boulder points are stored, so per-session points are summed from
-            // them without replaying the scoring.
+            // Rebuild session totals from cached boulder points.
             cached.result.copy(sessionPoints = sessionPointsFrom(sessions, cached.result.boulderPoints))
         } else {
             recalculate(sessions)
@@ -62,7 +48,7 @@ class ScoringEngine(
         session.id to session.boulders.sumOf { boulderPoints[it.id] ?: 0.0 }
     }
 
-    /** Replay every session and persist the outcome. Used after mutations and by the menu action. */
+    /** Replay all sessions and save the result. */
     suspend fun recalculate(sessions: List<ClimbingSession>): ProgressionResult {
         val ordered = sessions.sortedBy { it.startTime }
         val adapter = adapter()
@@ -81,15 +67,12 @@ class ScoringEngine(
     }
 }
 
-/** A persisted scoring outcome: the engine state plus the points derived from it. */
 data class ScoringState(
     val state: ProgressionState,
     val result: ProgressionResult,
 )
 
-/** Persistence abstraction so the engine stays free of SQLDelight and is testable. */
 interface ScoringStateStore {
     suspend fun load(): ScoringState?
     suspend fun save(state: ScoringState)
-    suspend fun clear()
 }
