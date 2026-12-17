@@ -21,8 +21,11 @@ internal class DatabaseScoringStateStore(
             ),
             result = ProgressionResult(
                 totalPoints = row.totalPoints,
+                theta = row.theta,
                 sessionPoints = emptyMap(), // Rebuilt from sessions on a cache hit.
-                boulderPoints = boulderPoints,
+                boulderPoints = boulderPoints.mapValues {
+                    BoulderPoints(base = it.value, surprise = 0.0, grit = 0.0, hasBreakdown = false)
+                },
             ),
         )
     }
@@ -34,7 +37,7 @@ internal class DatabaseScoringStateStore(
             completedSessions = state.state.completedSessions,
             scoringVersion = state.state.scoringVersion,
             configFingerprint = state.state.configFingerprint,
-            boulderPoints = state.result.boulderPoints,
+            boulderPoints = state.result.boulderPoints.mapValues { it.value.total },
         )
     }
 }

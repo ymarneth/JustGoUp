@@ -35,7 +35,13 @@ class ScoringAdapter(
         if (resolved.isEmpty()) return null
         val result = model.logSession(session.id, resolved.map { it.second })
         val pointsByBoulder = resolved.map { it.first }
-            .zip(result.climbs.map { it.points.total })
+            .zip(result.climbs.map {
+                BoulderPoints(
+                    base = it.points.awarded(com.justgoup.scoring.RewardType.BASE),
+                    surprise = it.points.awarded(com.justgoup.scoring.RewardType.SURPRISE),
+                    grit = it.points.awarded(com.justgoup.scoring.RewardType.GRIT),
+                )
+            })
             .toMap()
         return ScoredSession(pointsByBoulder)
     }

@@ -38,6 +38,9 @@ fun StatsScreen() {
 
     val gymStats by viewModel.gymStats.collectAsState()
     val totalPoints by viewModel.totalPoints.collectAsState()
+    val theta by viewModel.theta.collectAsState()
+    val averageSessionPoints by viewModel.averageSessionPoints.collectAsState()
+    val medianSessionPoints by viewModel.medianSessionPoints.collectAsState()
     val isLoading by viewModel.isLoading.collectAsState()
 
     Column(modifier = Modifier.fillMaxWidth()) {
@@ -53,6 +56,19 @@ fun StatsScreen() {
                 text = "${formatPoints(points)} pts",
                 style = BoulderTheme.typography.titleLarge,
                 color = BoulderTheme.colors.primary
+            )
+        }
+
+        if (theta != null || averageSessionPoints != null || medianSessionPoints != null) {
+            Spacer(Modifier.height(BoulderTheme.spacing.small.dp))
+            Text(
+                text = listOfNotNull(
+                    theta?.let { "Theta ${formatPoints(it)}" },
+                    averageSessionPoints?.let { "Avg ${formatPoints(it)} pts/session" },
+                    medianSessionPoints?.let { "Median ${formatPoints(it)} pts/session" },
+                ).joinToString(" • "),
+                style = BoulderTheme.typography.body,
+                color = BoulderTheme.colors.textSecondary
             )
         }
 

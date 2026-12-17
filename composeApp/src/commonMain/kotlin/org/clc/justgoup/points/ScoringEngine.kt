@@ -3,18 +3,28 @@ package org.clc.justgoup.points
 import com.justgoup.scoring.ProgressionState
 import org.clc.justgoup.climbingSession.ClimbingSession
 
+data class BoulderPoints(
+    val base: Double,
+    val surprise: Double,
+    val grit: Double,
+    val hasBreakdown: Boolean = true,
+) {
+    val total: Double get() = base + surprise + grit
+}
+
 data class ScoredSession(
-    val pointsByBoulder: Map<String, Double>,
+    val pointsByBoulder: Map<String, BoulderPoints>,
 )
 
 /** Total, per-session, and per-boulder points. */
 data class ProgressionResult(
     val totalPoints: Double,
+    val theta: Double,
     val sessionPoints: Map<String, Double>,
-    val boulderPoints: Map<String, Double>,
+    val boulderPoints: Map<String, BoulderPoints>,
 ) {
     companion object {
-        val EMPTY = ProgressionResult(0.0, emptyMap(), emptyMap())
+        val EMPTY = ProgressionResult(0.0, 0.0, emptyMap(), emptyMap())
     }
 }
 
@@ -43,9 +53,9 @@ class ScoringEngine(
 
     private fun sessionPointsFrom(
         sessions: List<ClimbingSession>,
-        boulderPoints: Map<String, Double>,
+        boulderPoints: Map<String, BoulderPoints>,
     ): Map<String, Double> = sessions.associate { session ->
-        session.id to session.boulders.sumOf { boulderPoints[it.id] ?: 0.0 }
+        session.id to session.boulders.sumOf { boulderPoints[it.id]?.total ?: 0.0 }
     }
 
     /** Replay all sessions and save the result. */
@@ -59,6 +69,7 @@ class ScoringEngine(
         val sessionPoints = sessionPointsFrom(ordered, boulderPoints)
         val result = ProgressionResult(
             totalPoints = model.totalPoints,
+            theta = model.theta,
             sessionPoints = sessionPoints,
             boulderPoints = boulderPoints,
         )

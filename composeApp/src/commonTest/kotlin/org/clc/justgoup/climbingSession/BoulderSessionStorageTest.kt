@@ -27,7 +27,7 @@ class BoulderSessionStorageTest {
 
         assertTrue(result.totalPoints > previousTotal)
         assertEquals(result.totalPoints, storage.points.value.totalPoints)
-        assertEquals(result.sessionPoints["s5"], result.boulderPoints["b5"])
+        assertEquals(result.sessionPoints["s5"], result.boulderPoints["b5"]?.total)
     }
 
     @Test
