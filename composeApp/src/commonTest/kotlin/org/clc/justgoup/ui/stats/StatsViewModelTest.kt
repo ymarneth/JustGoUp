@@ -43,7 +43,7 @@ class StatsViewModelTest {
 
         val viewModel = StatsViewModel(testSessionStorage(repository), testScoringEngine())
 
-        assertEquals(computeGymStats(sessions), viewModel.gymStats.value)
+        assertEquals(computeGymStats(sessions), viewModel.locationStats.value.map { it.gym })
         assertFalse(viewModel.isLoading.value)
     }
 
@@ -51,7 +51,7 @@ class StatsViewModelTest {
     fun `gym stats is empty and loading finishes when there are no sessions`() {
         val viewModel = StatsViewModel(testSessionStorage(), testScoringEngine())
 
-        assertEquals(emptyList(), viewModel.gymStats.value)
+        assertEquals(emptyList(), viewModel.locationStats.value)
         assertFalse(viewModel.isLoading.value)
     }
 
