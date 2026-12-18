@@ -33,6 +33,13 @@ android {
             }
         }
     }
+    sourceSets {
+        getByName("debug") {
+            assets.srcDir(
+                rootProject.layout.projectDirectory.dir("composeApp/build/generated/composeResources/androidMain/assets")
+            )
+        }
+    }
     buildTypes {
         getByName("release") {
             signingConfig = signingConfigs.getByName("ciRelease")
@@ -56,6 +63,10 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.koin.android)
     debugImplementation(libs.compose.ui.tooling)
+}
+
+tasks.matching { it.name == "mergeDebugAssets" }.configureEach {
+    dependsOn(":composeApp:copyAndroidMainComposeResourcesToAndroidAssets")
 }
 
 fun prop(name: String): String? {

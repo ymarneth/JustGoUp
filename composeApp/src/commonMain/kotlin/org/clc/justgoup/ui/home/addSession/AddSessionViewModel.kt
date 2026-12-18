@@ -5,11 +5,13 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.climbingSession.StartClimbingSessionCommand
 
 class AddSessionViewModel(
-    private val climbingSessionRepository: ClimbingSessionRepository
+    private val climbingSessionRepository: ClimbingSessionRepository,
+    private val storage: BoulderSessionStorage
 ) : ViewModel() {
 
     private val _recentLocations = MutableStateFlow<List<String>>(emptyList())
@@ -32,7 +34,9 @@ class AddSessionViewModel(
         )
 
         viewModelScope.launch {
-            val session = climbingSessionRepository.startSession(command)
+            val session = storage.invalidateAfter {
+                climbingSessionRepository.startSession(command)
+            }
             onSessionCreated(session.id)
         }
     }

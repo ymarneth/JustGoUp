@@ -16,6 +16,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.ui.theme.BoulderTheme
 import org.clc.justgoup.ui.theme.components.BoulderButton
@@ -35,9 +36,10 @@ fun SessionDetailScreen(
     onAddBoulder: (String) -> Unit,
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
-    val viewModel = remember { SessionDetailViewModel(repository, sessionId) }
+    val storage = koinInject<BoulderSessionStorage>()
+    val viewModel = remember { SessionDetailViewModel(repository, storage, sessionId) }
     val session by viewModel.session.collectAsState(initial = null)
-    val sessionStats by viewModel.sessionStats.collectAsState(initial = null)
+    val progression by viewModel.progression.collectAsState()
 
     val localBoulders = remember(session?.boulders) {
         session?.boulders?.toMutableStateList() ?: mutableStateListOf()
@@ -48,7 +50,10 @@ fun SessionDetailScreen(
 
     session?.let {
         Column(modifier = Modifier.fillMaxSize()) {
-            SessionHeader(session = it, stats = sessionStats)
+            SessionHeader(
+                session = it,
+                sessionPoints = progression.sessionPoints[it.id]
+            )
 
             Spacer(Modifier.height(BoulderTheme.spacing.medium.dp))
 
@@ -90,6 +95,7 @@ fun SessionDetailScreen(
                         ) {
                             BoulderCard(
                                 boulder = boulder,
+                                points = progression.boulderPoints[boulder.id],
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .animateItem(

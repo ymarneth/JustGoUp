@@ -1,0 +1,696 @@
+lookup_key,system,grade,system_key,beta_lower,beta_mid,beta_upper,category,system_code,p_send_theta0,provenance
+v-VB-,V-Scale,VB-,v,-3.66204096,-3.17865156,-2.69526215,bouldering,bldv,0.96002295,RES-0002 geometry
+v-VB,V-Scale,VB,v,-2.69526215,-2.19722458,-1.69918701,bouldering,bldv,0.90000000,RES-0002 geometry
+v-VB+,V-Scale,VB+,v,-1.69918701,-1.21579760,-0.73240819,bouldering,bldv,0.77132316,RES-0002 geometry
+v-V0-,V-Scale,V0-,v,-0.73240819,-0.24901879,0.23437062,bouldering,bldv,0.56193498,RES-0002 geometry
+v-V0,V-Scale,V0,v,0.23437062,0.73240819,1.04819480,bouldering,bldv,0.32466649,RES-0002 geometry
+v-V0+,V-Scale,V0+,v,1.04819480,1.35469357,1.66119234,bouldering,bldv,0.20510409,RES-0002 geometry
+v-V1,V-Scale,V1,v,1.66119234,1.89338838,2.47387847,bouldering,bldv,0.13085861,RES-0002 geometry
+v-V2,V-Scale,V2,v,2.47387847,3.05436856,3.63485865,bouldering,bldv,0.04502924,RES-0002 geometry
+v-V3,V-Scale,V3,v,3.63485865,4.21534874,4.79583883,bouldering,bldv,0.01455228,RES-0002 geometry
+v-V4,V-Scale,V4,v,4.79583883,5.37632892,6.06738856,bouldering,bldv,0.00460348,RES-0002 geometry
+v-V5,V-Scale,V5,v,6.06738856,6.53730911,7.13538981,bouldering,bldv,0.00144629,RES-0002 geometry
+v-V6,V-Scale,V6,v,7.13538981,7.69828929,8.26118877,bouldering,bldv,0.00045340,RES-0002 geometry
+v-V7,V-Scale,V7,v,8.26118877,8.85926947,9.43975957,bouldering,bldv,0.00014204,RES-0002 geometry
+v-V8,V-Scale,V8,v,9.43975957,10.02024966,10.61833036,bouldering,bldv,0.00004449,RES-0002 geometry
+v-V9,V-Scale,V9,v,10.61833036,11.18122984,11.74412932,bouldering,bldv,0.00001393,RES-0002 geometry
+v-V10,V-Scale,V10,v,11.74412932,12.34221002,12.92270012,bouldering,bldv,0.00000436,RES-0002 geometry
+v-V11,V-Scale,V11,v,12.92270012,13.50319021,14.10127091,bouldering,bldv,0.00000137,RES-0002 geometry
+v-V12,V-Scale,V12,v,14.10127091,14.66417039,15.22706987,bouldering,bldv,0.00000043,RES-0002 geometry
+v-V13,V-Scale,V13,v,15.22706987,15.82515057,16.40564066,bouldering,bldv,0.00000013,RES-0002 geometry
+v-V14,V-Scale,V14,v,16.40564066,16.98613076,17.56662085,bouldering,bldv,0.00000004,RES-0002 geometry
+v-V15,V-Scale,V15,v,17.56662085,18.14711094,18.74519164,bouldering,bldv,0.00000001,RES-0002 geometry
+v-V16,V-Scale,V16,v,18.74519164,19.30809112,19.87099061,bouldering,bldv,0.00000000,RES-0002 geometry
+v-V17,V-Scale,V17,v,19.87099061,20.46907131,21.06715201,bouldering,bldv,0.00000000,RES-0002 geometry
+b-B5.6,B-Scale,B5.6,b,-0.73240819,-0.43944492,-0.14648164,bouldering,bldb,0.60812676,RES-0002 geometry
+b-B5.7,B-Scale,B5.7,b,-0.14648164,0.14648164,0.43944492,bouldering,bldb,0.46344493,RES-0002 geometry
+b-B5.8,B-Scale,B5.8,b,0.43944492,0.73240819,0.91816502,bouldering,bldb,0.32466649,RES-0002 geometry
+b-B5.9,B-Scale,B5.9,b,0.91816502,1.10392185,1.28967868,bouldering,bldb,0.24900578,RES-0002 geometry
+b-B5.10,B-Scale,B5.10,b,1.28967868,1.69834370,2.42743926,bouldering,bldb,0.15468171,RES-0002 geometry
+b-B5.10+,B-Scale,B5.10+,b,2.42743926,2.75251371,3.07758816,bouldering,bldb,0.05994484,RES-0002 geometry
+b-B1-,B-Scale,B1-,b,3.07758816,3.56519984,4.05281152,bouldering,bldb,0.02751295,RES-0002 geometry
+b-B1,B-Scale,B1,b,4.05281152,4.51720359,4.98159566,bouldering,bldb,0.01080157,RES-0002 geometry
+b-B1+,B-Scale,B1+,b,4.98159566,5.48689847,6.06738856,bouldering,bldb,0.00412359,RES-0002 geometry
+b-B2-,B-Scale,B2-,b,6.06738856,7.10020859,8.26118877,bouldering,bldb,0.00082425,RES-0002 geometry
+b-B2,B-Scale,B2,b,8.26118877,9.43975957,10.61833036,bouldering,bldb,0.00007949,RES-0002 geometry
+b-B2+,B-Scale,B2+,b,10.61833036,11.77931054,12.92270012,bouldering,bldb,0.00000766,RES-0002 geometry
+b-B3,B-Scale,B3,b,12.92270012,14.66417039,16.40564066,bouldering,bldb,0.00000043,RES-0002 geometry
+s-S1-,S-Scale,S1-,s,1.66119234,1.78193428,1.91660798,bouldering,blds,0.14406445,RES-0002 geometry
+s-S1,S-Scale,S1,s,1.91660798,2.19524322,2.47387847,bouldering,blds,0.10017846,RES-0002 geometry
+s-S1+,S-Scale,S1+,s,2.47387847,2.77573331,3.07758816,bouldering,blds,0.05864968,RES-0002 geometry
+s-S2-,S-Scale,S2-,s,3.07758816,3.35622341,3.63485865,bouldering,blds,0.03369196,RES-0002 geometry
+s-S2,S-Scale,S2,s,3.63485865,3.93671350,4.23856835,bouldering,blds,0.01913880,RES-0002 geometry
+s-S2+,S-Scale,S2+,s,4.23856835,4.51720359,4.79583883,bouldering,blds,0.01080157,RES-0002 geometry
+s-S3-,S-Scale,S3-,s,4.79583883,5.09769368,5.40397131,bouldering,blds,0.00607371,RES-0002 geometry
+s-S3,S-Scale,S3,s,5.40397131,5.73567993,6.06738856,bouldering,blds,0.00321830,RES-0002 geometry
+s-S3+,S-Scale,S3+,s,6.06738856,6.42673957,6.85394007,bouldering,blds,0.00161510,RES-0002 geometry
+s-S4-,S-Scale,S4-,s,6.85394007,7.27611468,7.69828929,bouldering,blds,0.00069139,RES-0002 geometry
+s-S4,S-Scale,S4,s,7.69828929,8.15564512,8.61300095,bouldering,blds,0.00028703,RES-0002 geometry
+s-S4+,S-Scale,S4+,s,8.61300095,9.03000185,9.43975957,bouldering,blds,0.00011975,RES-0002 geometry
+s-S5-,S-Scale,S5-,s,9.43975957,9.88366375,10.33688062,bouldering,blds,0.00005100,RES-0002 geometry
+s-S5,S-Scale,S5,s,10.33688062,10.75905523,11.18122984,bouldering,blds,0.00002125,RES-0002 geometry
+s-S5+,S-Scale,S5+,s,11.18122984,11.63858567,12.09594150,bouldering,blds,0.00000882,RES-0002 geometry
+s-S6-,S-Scale,S6-,s,12.09594150,12.51294240,12.92270012,bouldering,blds,0.00000368,RES-0002 geometry
+s-S6,S-Scale,S6,s,12.92270012,13.50319021,14.10127091,bouldering,blds,0.00000137,RES-0002 geometry
+s-S6+,S-Scale,S6+,s,14.10127091,14.66417039,15.22706987,bouldering,blds,0.00000043,RES-0002 geometry
+p-P0,P-Scale,P0,p,-0.73240819,-0.36620410,0.00000000,bouldering,bldp,0.59054144,RES-0002 geometry
+p-P1,P-Scale,P1,p,0.00000000,0.36620410,0.73240819,bouldering,bldp,0.40945856,RES-0002 geometry
+p-P2,P-Scale,P2,p,0.73240819,0.96460423,1.19680027,bouldering,bldp,0.27595730,RES-0002 geometry
+p-P3,P-Scale,P3,p,1.19680027,1.42899630,1.66119234,bouldering,bldp,0.19325512,RES-0002 geometry
+p-P4,P-Scale,P4,p,1.66119234,1.89338838,2.47387847,bouldering,bldp,0.13085861,RES-0002 geometry
+p-P5,P-Scale,P5,p,2.47387847,3.05436856,3.63485865,bouldering,bldp,0.04502924,RES-0002 geometry
+p-P6,P-Scale,P6,p,3.63485865,4.21534874,4.79583883,bouldering,bldp,0.01455228,RES-0002 geometry
+p-P7,P-Scale,P7,p,4.79583883,5.37632892,6.06738856,bouldering,bldp,0.00460348,RES-0002 geometry
+p-P8,P-Scale,P8,p,6.06738856,6.81875885,7.69828929,bouldering,bldp,0.00109188,RES-0002 geometry
+p-P9,P-Scale,P9,p,7.69828929,8.57781973,9.43975957,bouldering,bldp,0.00018820,RES-0002 geometry
+p-P10,P-Scale,P10,p,9.43975957,10.30169940,11.18122984,bouldering,bldp,0.00003357,RES-0002 geometry
+p-P11,P-Scale,P11,p,11.18122984,12.06076028,12.92270012,bouldering,bldp,0.00000578,RES-0002 geometry
+p-P12,P-Scale,P12,p,12.92270012,13.50319021,14.10127091,bouldering,bldp,0.00000137,RES-0002 geometry
+p-P13,P-Scale,P13,p,14.10127091,14.69935161,15.29743231,bouldering,bldp,0.00000041,RES-0002 geometry
+p-P14,P-Scale,P14,p,15.29743231,15.85929705,16.40564066,bouldering,bldp,0.00000013,RES-0002 geometry
+p-P15,P-Scale,P15,p,16.40564066,16.98613076,17.56662085,bouldering,bldp,0.00000004,RES-0002 geometry
+p-P16,P-Scale,P16,p,17.56662085,18.14711094,18.74519164,bouldering,bldp,0.00000001,RES-0002 geometry
+jt-A-,Joshua Tree Scale,A-,jt,1.66119234,1.84694917,2.24168243,bouldering,bldjt,0.13623150,RES-0002 geometry
+jt-A,Joshua Tree Scale,A,jt,2.24168243,2.70607450,3.17046658,bouldering,bldjt,0.06261586,RES-0002 geometry
+jt-A+,Joshua Tree Scale,A+,jt,3.17046658,3.63485865,4.09925072,bouldering,bldjt,0.02570926,RES-0002 geometry
+jt-B-,Joshua Tree Scale,B-,jt,4.09925072,4.56364280,5.02803487,bouldering,bldjt,0.01031648,RES-0002 geometry
+jt-B,Joshua Tree Scale,B,jt,5.02803487,5.51454085,6.06738856,bouldering,bldjt,0.00401162,RES-0002 geometry
+jt-B+,Joshua Tree Scale,B+,jt,6.06738856,6.64285276,7.34647711,bouldering,bldjt,0.00130161,RES-0002 geometry
+jt-C-,Joshua Tree Scale,C-,jt,7.34647711,8.05010147,8.75372582,bouldering,bldjt,0.00031897,RES-0002 geometry
+jt-C,Joshua Tree Scale,C,jt,8.75372582,9.43975957,10.12579331,bouldering,bldjt,0.00007949,RES-0002 geometry
+jt-C+,Joshua Tree Scale,C+,jt,10.12579331,10.82941766,11.53304202,bouldering,bldjt,0.00001981,RES-0002 geometry
+jt-D-,Joshua Tree Scale,D-,jt,11.53304202,12.23666637,12.92270012,bouldering,bldjt,0.00000485,RES-0002 geometry
+jt-D,Joshua Tree Scale,D,jt,12.92270012,13.50319021,14.10127091,bouldering,bldjt,0.00000137,RES-0002 geometry
+jt-D+,Joshua Tree Scale,D+,jt,14.10127091,14.66417039,15.22706987,bouldering,bldjt,0.00000043,RES-0002 geometry
+font-1A,Fontainebleau,1A,font,-3.66204096,-3.57415198,-3.48626300,bouldering,fb,0.97272556,RES-0002 geometry
+font-1A+,Fontainebleau,1A+,font,-3.48626300,-3.41302218,-3.33978136,bouldering,fb,0.96810904,RES-0002 geometry
+font-1B,Fontainebleau,1B,font,-3.33978136,-3.25189237,-3.16400339,bouldering,fb,0.96274105,RES-0002 geometry
+font-1B+,Fontainebleau,1B+,font,-3.16400339,-3.09076257,-3.01752175,bouldering,fb,0.95651010,RES-0002 geometry
+font-1C,Fontainebleau,1C,font,-3.01752175,-2.92963277,-2.84174379,bouldering,fb,0.94929200,RES-0002 geometry
+font-1C+,Fontainebleau,1C+,font,-2.84174379,-2.76850297,-2.69526215,bouldering,fb,0.94094986,RES-0002 geometry
+font-2A,Fontainebleau,2A,font,-2.69526215,-2.60737317,-2.51948418,bouldering,fb,0.93133460,RES-0002 geometry
+font-2A+,Fontainebleau,2A+,font,-2.51948418,-2.44624336,-2.37300254,bouldering,fb,0.92028630,RES-0002 geometry
+font-2B,Fontainebleau,2B,font,-2.37300254,-2.28511356,-2.19722458,bouldering,fb,0.90763662,RES-0002 geometry
+font-2B+,Fontainebleau,2B+,font,-2.19722458,-2.10933559,-2.02144661,bouldering,fb,0.89180724,RES-0002 geometry
+font-2C,Fontainebleau,2C,font,-2.02144661,-1.94820579,-1.87496497,bouldering,fb,0.87525087,RES-0002 geometry
+font-2C+,Fontainebleau,2C+,font,-1.87496497,-1.78707599,-1.69918701,bouldering,fb,0.85656841,RES-0002 geometry
+font-3A,Fontainebleau,3A,font,-1.69918701,-1.62594619,-1.55270537,bouldering,fb,0.83561355,RES-0002 geometry
+font-3A+,Fontainebleau,3A+,font,-1.55270537,-1.46481638,-1.37692740,bouldering,fb,0.81226822,RES-0002 geometry
+font-3B,Fontainebleau,3B,font,-1.37692740,-1.30368658,-1.23044576,bouldering,fb,0.78645478,RES-0002 geometry
+font-3B+,Fontainebleau,3B+,font,-1.23044576,-1.14255678,-1.05466780,bouldering,fb,0.75814876,RES-0002 geometry
+font-3C,Fontainebleau,3C,font,-1.05466780,-0.98142698,-0.90818616,bouldering,fb,0.72739127,RES-0002 geometry
+font-3C+,Fontainebleau,3C+,font,-0.90818616,-0.82029718,-0.73240819,bouldering,fb,0.69429942,RES-0002 geometry
+font-4A,Fontainebleau,4A,font,-0.73240819,-0.48338941,-0.23437062,bouldering,fb,0.61854791,RES-0002 geometry
+font-4A+,Fontainebleau,4A+,font,-0.23437062,0.00000000,0.23437062,bouldering,fb,0.50000000,RES-0002 geometry
+font-4B,Fontainebleau,4B,font,0.23437062,0.48338941,0.73240819,bouldering,fb,0.38145209,RES-0002 geometry
+font-4B+,Fontainebleau,4B+,font,0.73240819,0.89030150,1.04819480,bouldering,fb,0.29104761,RES-0002 geometry
+font-4C,Fontainebleau,4C,font,1.04819480,1.19680027,1.34540573,bouldering,fb,0.23204492,RES-0002 geometry
+font-4C+,Fontainebleau,4C+,font,1.34540573,1.50329903,1.66119234,bouldering,fb,0.18193400,RES-0002 geometry
+font-5A,Fontainebleau,5A,font,1.66119234,1.75407075,1.84694917,bouldering,fb,0.14753449,RES-0002 geometry
+font-5A+,Fontainebleau,5A+,font,1.84694917,2.00948639,2.24168243,bouldering,fb,0.11821050,RES-0002 geometry
+font-5B,Fontainebleau,5B,font,2.24168243,2.47387847,2.70607450,bouldering,fb,0.07770981,RES-0002 geometry
+font-5B+,Fontainebleau,5B+,font,2.70607450,2.93827054,3.17046658,bouldering,fb,0.05029382,RES-0002 geometry
+font-5C,Fontainebleau,5C,font,3.17046658,3.40266261,3.63485865,bouldering,fb,0.03221235,RES-0002 geometry
+font-5C+,Fontainebleau,5C+,font,3.63485865,3.86705469,4.09925072,bouldering,fb,0.02049122,RES-0002 geometry
+font-6A,Fontainebleau,6A,font,4.09925072,4.33144676,4.56364280,bouldering,fb,0.01297787,RES-0002 geometry
+font-6A+,Fontainebleau,6A+,font,4.56364280,4.79583883,5.02803487,bouldering,fb,0.00819633,RES-0002 geometry
+font-6B,Fontainebleau,6B,font,5.02803487,5.26023091,5.51454085,bouldering,fb,0.00516727,RES-0002 geometry
+font-6B+,Fontainebleau,6B+,font,5.51454085,5.79096470,6.06738856,bouldering,fb,0.00304573,RES-0002 geometry
+font-6C,Fontainebleau,6C,font,6.06738856,6.42673957,6.85394007,bouldering,fb,0.00161510,RES-0002 geometry
+font-6C+,Fontainebleau,6C+,font,6.85394007,7.27611468,7.69828929,bouldering,fb,0.00069139,RES-0002 geometry
+font-7A,Fontainebleau,7A,font,7.69828929,8.15564512,8.61300095,bouldering,fb,0.00028703,RES-0002 geometry
+font-7A+,Fontainebleau,7A+,font,8.61300095,9.03000185,9.43975957,bouldering,fb,0.00011975,RES-0002 geometry
+font-7B,Fontainebleau,7B,font,9.43975957,9.88366375,10.33688062,bouldering,fb,0.00005100,RES-0002 geometry
+font-7B+,Fontainebleau,7B+,font,10.33688062,10.75905523,11.18122984,bouldering,fb,0.00002125,RES-0002 geometry
+font-7C,Fontainebleau,7C,font,11.18122984,11.63858567,12.09594150,bouldering,fb,0.00000882,RES-0002 geometry
+font-7C+,Fontainebleau,7C+,font,12.09594150,12.51294240,12.92270012,bouldering,fb,0.00000368,RES-0002 geometry
+font-8A,Fontainebleau,8A,font,12.92270012,13.50319021,14.10127091,bouldering,fb,0.00000137,RES-0002 geometry
+font-8A+,Fontainebleau,8A+,font,14.10127091,14.66417039,15.22706987,bouldering,fb,0.00000043,RES-0002 geometry
+font-8B,Fontainebleau,8B,font,15.22706987,15.82515057,16.40564066,bouldering,fb,0.00000013,RES-0002 geometry
+font-8B+,Fontainebleau,8B+,font,16.40564066,16.98613076,17.56662085,bouldering,fb,0.00000004,RES-0002 geometry
+font-8C,Fontainebleau,8C,font,17.56662085,18.14711094,18.74519164,bouldering,fb,0.00000001,RES-0002 geometry
+font-8C+,Fontainebleau,8C+,font,18.74519164,19.30809112,19.87099061,bouldering,fb,0.00000000,RES-0002 geometry
+font-9A,Fontainebleau,9A,font,19.87099061,20.46907131,21.06715201,bouldering,fb,0.00000000,RES-0002 geometry
+font-9A+,Fontainebleau,9A+,font,21.06715201,21.31342053,21.55968905,bouldering,fb,0.00000000,RES-0002 geometry
+font-9B,Fontainebleau,9B,font,21.55968905,21.77077636,21.98186367,bouldering,fb,0.00000000,RES-0002 geometry
+font-9B+,Fontainebleau,9B+,font,21.98186367,22.22813219,22.47440071,bouldering,fb,0.00000000,RES-0002 geometry
+font-9C,Fontainebleau,9C,font,22.47440071,22.68548802,22.89657532,bouldering,fb,0.00000000,RES-0002 geometry
+font-9C+,Fontainebleau,9C+,font,22.89657532,23.14284385,23.38911237,bouldering,fb,0.00000000,RES-0002 geometry
+annot-B1,Annot B-Scale,B1,annot,-0.73240819,0.00000000,0.73240819,bouldering,annot,0.50000000,RES-0002 geometry
+annot-B2,Annot B-Scale,B2,annot,0.73240819,1.19680027,1.66119234,bouldering,annot,0.23204492,RES-0002 geometry
+annot-B3,Annot B-Scale,B3,annot,1.66119234,1.89338838,2.47387847,bouldering,annot,0.13085861,RES-0002 geometry
+annot-B4,Annot B-Scale,B4,annot,2.47387847,3.05436856,3.63485865,bouldering,annot,0.04502924,RES-0002 geometry
+annot-B5,Annot B-Scale,B5,annot,3.63485865,4.21534874,4.79583883,bouldering,annot,0.01455228,RES-0002 geometry
+annot-B6,Annot B-Scale,B6,annot,4.79583883,5.37632892,6.06738856,bouldering,annot,0.00460348,RES-0002 geometry
+annot-B7,Annot B-Scale,B7,annot,6.06738856,6.45438195,6.92430250,bouldering,annot,0.00157114,RES-0002 geometry
+annot-B8,Annot B-Scale,B8,annot,6.92430250,7.45202077,7.97973903,bouldering,annot,0.00057993,RES-0002 geometry
+annot-B9,Annot B-Scale,B9,annot,7.97973903,8.47227608,8.96170890,bouldering,annot,0.00020914,RES-0002 geometry
+annot-B10,Annot B-Scale,B10,annot,8.96170890,9.43975957,9.91781023,bouldering,annot,0.00007949,RES-0002 geometry
+annot-B11,Annot B-Scale,B11,annot,9.91781023,10.40724305,10.89978010,bouldering,annot,0.00003021,RES-0002 geometry
+annot-B12,Annot B-Scale,B12,annot,10.89978010,11.42749836,11.95521663,bouldering,annot,0.00001089,RES-0002 geometry
+annot-B13,Annot B-Scale,B13,annot,11.95521663,12.44464945,12.92270012,bouldering,annot,0.00000394,RES-0002 geometry
+annot-B14,Annot B-Scale,B14,annot,12.92270012,13.89018360,14.87525770,bouldering,annot,0.00000093,RES-0002 geometry
+annot-B15,Annot B-Scale,B15,annot,14.87525770,15.85929705,16.81539838,bouldering,annot,0.00000013,RES-0002 geometry
+annot-B16,Annot B-Scale,B16,annot,16.81539838,17.77149970,18.74519164,bouldering,annot,0.00000002,RES-0002 geometry
+fonttrav-1A,Font Traverse,1A,fonttrav,-3.66204096,-3.57415198,-3.48626300,bouldering,fb_trav,0.97272556,RES-0002 geometry
+fonttrav-1A+,Font Traverse,1A+,fonttrav,-3.48626300,-3.41302218,-3.33978136,bouldering,fb_trav,0.96810904,RES-0002 geometry
+fonttrav-1B,Font Traverse,1B,fonttrav,-3.33978136,-3.25189237,-3.16400339,bouldering,fb_trav,0.96274105,RES-0002 geometry
+fonttrav-1B+,Font Traverse,1B+,fonttrav,-3.16400339,-3.09076257,-3.01752175,bouldering,fb_trav,0.95651010,RES-0002 geometry
+fonttrav-1C,Font Traverse,1C,fonttrav,-3.01752175,-2.92963277,-2.84174379,bouldering,fb_trav,0.94929200,RES-0002 geometry
+fonttrav-1C+,Font Traverse,1C+,fonttrav,-2.84174379,-2.76850297,-2.69526215,bouldering,fb_trav,0.94094986,RES-0002 geometry
+fonttrav-2A,Font Traverse,2A,fonttrav,-2.69526215,-2.60737317,-2.51948418,bouldering,fb_trav,0.93133460,RES-0002 geometry
+fonttrav-2A+,Font Traverse,2A+,fonttrav,-2.51948418,-2.44624336,-2.37300254,bouldering,fb_trav,0.92028630,RES-0002 geometry
+fonttrav-2B,Font Traverse,2B,fonttrav,-2.37300254,-2.28511356,-2.19722458,bouldering,fb_trav,0.90763662,RES-0002 geometry
+fonttrav-2B+,Font Traverse,2B+,fonttrav,-2.19722458,-2.10933559,-2.02144661,bouldering,fb_trav,0.89180724,RES-0002 geometry
+fonttrav-2C,Font Traverse,2C,fonttrav,-2.02144661,-1.94820579,-1.87496497,bouldering,fb_trav,0.87525087,RES-0002 geometry
+fonttrav-2C+,Font Traverse,2C+,fonttrav,-1.87496497,-1.78707599,-1.69918701,bouldering,fb_trav,0.85656841,RES-0002 geometry
+fonttrav-3A,Font Traverse,3A,fonttrav,-1.69918701,-1.62594619,-1.55270537,bouldering,fb_trav,0.83561355,RES-0002 geometry
+fonttrav-3A+,Font Traverse,3A+,fonttrav,-1.55270537,-1.46481638,-1.37692740,bouldering,fb_trav,0.81226822,RES-0002 geometry
+fonttrav-3B,Font Traverse,3B,fonttrav,-1.37692740,-1.30368658,-1.23044576,bouldering,fb_trav,0.78645478,RES-0002 geometry
+fonttrav-3B+,Font Traverse,3B+,fonttrav,-1.23044576,-1.14255678,-1.05466780,bouldering,fb_trav,0.75814876,RES-0002 geometry
+fonttrav-3C,Font Traverse,3C,fonttrav,-1.05466780,-0.98142698,-0.90818616,bouldering,fb_trav,0.72739127,RES-0002 geometry
+fonttrav-3C+,Font Traverse,3C+,fonttrav,-0.90818616,-0.82029718,-0.73240819,bouldering,fb_trav,0.69429942,RES-0002 geometry
+fonttrav-4A,Font Traverse,4A,fonttrav,-0.73240819,-0.61522288,-0.49803757,bouldering,fb_trav,0.64913129,RES-0002 geometry
+fonttrav-4A+,Font Traverse,4A+,fonttrav,-0.49803757,-0.39550042,-0.29296328,bouldering,fb_trav,0.59760611,RES-0002 geometry
+fonttrav-4B,Font Traverse,4B,fonttrav,-0.29296328,-0.17577797,-0.05859266,bouldering,fb_trav,0.54383169,RES-0002 geometry
+fonttrav-4B+,Font Traverse,4B+,fonttrav,-0.05859266,0.05859266,0.17577797,bouldering,fb_trav,0.48535603,RES-0002 geometry
+fonttrav-4C,Font Traverse,4C,fonttrav,0.17577797,0.27831511,0.38085226,bouldering,fb_trav,0.43086690,RES-0002 geometry
+fonttrav-4C+,Font Traverse,4C+,fonttrav,0.38085226,0.49803757,0.61522288,bouldering,fb_trav,0.37800196,RES-0002 geometry
+fonttrav-5A,Font Traverse,5A,fonttrav,0.61522288,0.73240819,0.80671092,bouldering,fb_trav,0.32466649,RES-0002 geometry
+fonttrav-5A+,Font Traverse,5A+,fonttrav,0.80671092,0.88101366,0.95531639,bouldering,fb_trav,0.29296777,RES-0002 geometry
+fonttrav-5B,Font Traverse,5B,fonttrav,0.95531639,1.02033128,1.08534617,bouldering,fb_trav,0.26496288,RES-0002 geometry
+fonttrav-5B+,Font Traverse,5B+,fonttrav,1.08534617,1.15964890,1.23395163,bouldering,fb_trav,0.23873109,RES-0002 geometry
+fonttrav-5C,Font Traverse,5C,fonttrav,1.23395163,1.30825436,1.38255709,bouldering,fb_trav,0.21277910,RES-0002 geometry
+fonttrav-5C+,Font Traverse,5C+,fonttrav,1.38255709,1.44757199,1.51258688,bouldering,fb_trav,0.19037552,RES-0002 geometry
+fonttrav-6A,Font Traverse,6A,fonttrav,1.51258688,1.58688961,1.66119234,bouldering,fb_trav,0.16982196,RES-0002 geometry
+fonttrav-6A+,Font Traverse,6A+,fonttrav,1.66119234,1.79122212,1.96304719,bouldering,fb_trav,0.14292295,RES-0002 geometry
+fonttrav-6B,Font Traverse,6B,fonttrav,1.96304719,2.31134124,2.65963530,bouldering,fb_trav,0.09018803,RES-0002 geometry
+fonttrav-6B+,Font Traverse,6B+,fonttrav,2.65963530,2.98470975,3.30978420,bouldering,fb_trav,0.04812144,RES-0002 geometry
+fonttrav-6C,Font Traverse,6C,fonttrav,3.30978420,3.63485865,3.95993310,bouldering,fb_trav,0.02570926,RES-0002 geometry
+fonttrav-6C+,Font Traverse,6C+,fonttrav,3.95993310,4.28500755,4.61008200,bouldering,fb_trav,0.01358639,RES-0002 geometry
+fonttrav-7A,Font Traverse,7A,fonttrav,4.61008200,4.95837606,5.30667011,bouldering,fb_trav,0.00697533,RES-0002 geometry
+fonttrav-7A+,Font Traverse,7A+,fonttrav,5.30667011,5.68039516,6.06738856,bouldering,fb_trav,0.00340061,RES-0002 geometry
+fonttrav-7B,Font Traverse,7B,fonttrav,6.06738856,6.42673957,6.85394007,bouldering,fb_trav,0.00161510,RES-0002 geometry
+fonttrav-7B+,Font Traverse,7B+,fonttrav,6.85394007,7.27611468,7.69828929,bouldering,fb_trav,0.00069139,RES-0002 geometry
+fonttrav-7C,Font Traverse,7C,fonttrav,7.69828929,8.15564512,8.61300095,bouldering,fb_trav,0.00028703,RES-0002 geometry
+fonttrav-7C+,Font Traverse,7C+,fonttrav,8.61300095,9.03000185,9.43975957,bouldering,fb_trav,0.00011975,RES-0002 geometry
+fonttrav-8A,Font Traverse,8A,fonttrav,9.43975957,9.88366375,10.33688062,bouldering,fb_trav,0.00005100,RES-0002 geometry
+fonttrav-8A+,Font Traverse,8A+,fonttrav,10.33688062,10.75905523,11.18122984,bouldering,fb_trav,0.00002125,RES-0002 geometry
+fonttrav-8B,Font Traverse,8B,fonttrav,11.18122984,11.63858567,12.09594150,bouldering,fb_trav,0.00000882,RES-0002 geometry
+fonttrav-8B+,Font Traverse,8B+,fonttrav,12.09594150,12.51294240,12.92270012,bouldering,fb_trav,0.00000368,RES-0002 geometry
+fonttrav-8C,Font Traverse,8C,fonttrav,12.92270012,13.40075078,13.89018360,bouldering,fb_trav,0.00000151,RES-0002 geometry
+fonttrav-8C+,Font Traverse,8C+,fonttrav,13.89018360,14.41790187,14.94562013,bouldering,fb_trav,0.00000055,RES-0002 geometry
+fonttrav-9A,Font Traverse,9A,fonttrav,14.94562013,15.43815718,15.92759000,bouldering,fb_trav,0.00000020,RES-0002 geometry
+fonttrav-9A+,Font Traverse,9A+,fonttrav,15.92759000,16.40564066,16.88369133,bouldering,fb_trav,0.00000008,RES-0002 geometry
+fonttrav-9B,Font Traverse,9B,fonttrav,16.88369133,17.36174199,17.83979266,bouldering,fb_trav,0.00000003,RES-0002 geometry
+fonttrav-9B+,Font Traverse,9B+,fonttrav,17.83979266,18.35819825,18.88591651,bouldering,fb_trav,0.00000001,RES-0002 geometry
+fonttrav-9C,Font Traverse,9C,fonttrav,18.88591651,19.37845356,19.87099061,bouldering,fb_trav,0.00000000,RES-0002 geometry
+sb-1,Steinbock-V,1,sb,-2.69526215,-2.19722458,-1.69918701,bouldering,steinbock_v,0.90000000,manual Steinbock Font range
+sb-2,Steinbock-V,2,sb,-0.73240819,0.00000000,0.73240819,bouldering,steinbock_v,0.50000000,SB2 corrected to Font 4A–4B
+sb-3,Steinbock-V,3,sb,-0.73240819,0.48338941,1.34540573,bouldering,steinbock_v,0.38145209,manual Steinbock Font range
+sb-4,Steinbock-V,4,sb,1.34540573,2.07914520,3.63485865,bouldering,steinbock_v,0.11114038,manual Steinbock Font range
+sb-5,Steinbock-V,5,sb,3.63485865,4.79583883,6.06738856,bouldering,steinbock_v,0.00819633,manual Steinbock Font range
+sb-6,Steinbock-V,6,sb,5.51454085,6.92430250,8.61300095,bouldering,steinbock_v,0.00098262,manual Steinbock Font range
+sb-7,Steinbock-V,7,sb,8.61300095,9.88366375,11.18122984,bouldering,steinbock_v,0.00005100,manual Steinbock Font range
+sb-8,Steinbock-V,8,sb,11.18122984,13.19587192,15.22706987,bouldering,steinbock_v,0.00000186,manual Steinbock Font range
+au-1,Ewbanks,1,au,-16.58619148,-16.09474877,-15.55416179,climbing,au,0.99999990,RES-0002 geometry
+au-2,Ewbanks,2,au,-15.55416179,-14.92757234,-14.37469929,climbing,au,0.99999967,RES-0002 geometry
+au-3,Ewbanks,3,au,-14.37469929,-13.78496803,-13.26895319,climbing,au,0.99999897,RES-0002 geometry
+au-4,Ewbanks,4,au,-13.26895319,-12.75293834,-12.16320709,climbing,au,0.99999711,RES-0002 geometry
+au-5,Ewbanks,5,au,-12.16320709,-11.61033404,-10.98374458,climbing,au,0.99999093,RES-0002 geometry
+au-6,Ewbanks,6,au,-10.98374458,-10.44315760,-9.95171489,climbing,au,0.99997085,RES-0002 geometry
+au-7,Ewbanks,7,au,-9.95171489,-9.46027218,-8.91968520,climbing,au,0.99992212,RES-0002 geometry
+au-8,Ewbanks,8,au,-8.91968520,-8.29309574,-7.74022269,climbing,au,0.99974982,RES-0002 geometry
+au-9,Ewbanks,9,au,-7.74022269,-7.15049144,-6.63447659,climbing,au,0.99921614,RES-0002 geometry
+au-10,Ewbanks,10,au,-6.63447659,-6.11846175,-5.52873049,climbing,au,0.99780300,RES-0002 geometry
+au-11,Ewbanks,11,au,-5.52873049,-4.97585745,-4.34926799,climbing,au,0.99314472,RES-0002 geometry
+au-12,Ewbanks,12,au,-4.34926799,-3.80868101,-3.31723830,climbing,au,0.97830376,RES-0002 geometry
+au-13,Ewbanks,13,au,-3.31723830,-2.52741965,-1.65861915,climbing,au,0.92604182,RES-0002 geometry
+au-14,Ewbanks,14,au,-1.65861915,-0.92145508,-0.15796373,climbing,au,0.71533850,RES-0002 geometry
+au-15,Ewbanks,15,au,-0.15796373,0.69109131,1.47432813,climbing,au,0.33379035,RES-0002 geometry
+au-16,Ewbanks,16,au,1.47432813,2.25756495,3.10661999,climbing,au,0.09469892,RES-0002 geometry
+au-17,Ewbanks,17,au,3.10661999,3.87011135,4.60727541,climbing,au,0.02042996,RES-0002 geometry
+au-18,Ewbanks,18,au,4.60727541,5.47607592,6.26589456,climbing,au,0.00416828,RES-0002 geometry
+au-19,Ewbanks,19,au,6.26589456,6.71345846,7.15049144,climbing,au,0.00121298,RES-0002 geometry
+au-20,Ewbanks,20,au,7.15049144,7.54364561,7.95084100,climbing,au,0.00052918,RES-0002 geometry
+au-21,Ewbanks,21,au,7.95084100,8.39840489,8.84596879,climbing,au,0.00022518,RES-0002 geometry
+au-22,Ewbanks,22,au,8.84596879,9.29353269,9.74109659,climbing,au,0.00009201,RES-0002 geometry
+au-23,Ewbanks,23,au,9.74109659,10.14829197,10.54144614,climbing,au,0.00003914,RES-0002 geometry
+au-24,Ewbanks,24,au,10.54144614,10.97847913,11.42604302,climbing,au,0.00001706,RES-0002 geometry
+au-25,Ewbanks,25,au,11.42604302,11.79462506,12.16320709,climbing,au,0.00000754,RES-0002 geometry
+au-26,Ewbanks,26,au,12.16320709,12.53178912,12.90037115,climbing,au,0.00000361,RES-0002 geometry
+au-27,Ewbanks,27,au,12.90037115,13.26895319,13.63753522,climbing,au,0.00000173,RES-0002 geometry
+au-28,Ewbanks,28,au,13.63753522,14.00611725,14.37469929,climbing,au,0.00000083,RES-0002 geometry
+au-29,Ewbanks,29,au,14.37469929,14.74328132,15.11186335,climbing,au,0.00000040,RES-0002 geometry
+au-30,Ewbanks,30,au,15.11186335,15.48044539,15.84902742,climbing,au,0.00000019,RES-0002 geometry
+au-31,Ewbanks,31,au,15.84902742,16.21760945,16.58619148,climbing,au,0.00000009,RES-0002 geometry
+au-32,Ewbanks,32,au,16.58619148,16.95477352,17.32335555,climbing,au,0.00000004,RES-0002 geometry
+au-33,Ewbanks,33,au,17.32335555,17.69193758,18.06051962,climbing,au,0.00000002,RES-0002 geometry
+au-34,Ewbanks,34,au,18.06051962,18.42910165,18.79768368,climbing,au,0.00000001,RES-0002 geometry
+au-35,Ewbanks,35,au,18.79768368,19.16626572,19.53484775,climbing,au,0.00000000,RES-0002 geometry
+au-36,Ewbanks,36,au,19.53484775,19.90342978,20.27201181,climbing,au,0.00000000,RES-0002 geometry
+au-37,Ewbanks,37,au,20.27201181,20.64059385,21.00917588,climbing,au,0.00000000,RES-0002 geometry
+au-38,Ewbanks,38,au,21.00917588,21.37775791,21.74633995,climbing,au,0.00000000,RES-0002 geometry
+au-39,Ewbanks,39,au,21.74633995,22.11492198,22.48350401,climbing,au,0.00000000,RES-0002 geometry
+yds-5.0,YDS,5.0,yds,-13.63753522,-12.82665475,-11.91748573,climbing,yds,0.99999731,RES-0002 geometry
+yds-5.1,YDS,5.1,yds,-11.91748573,-11.05746099,-10.19743625,climbing,yds,0.99998423,RES-0002 geometry
+yds-5.2,YDS,5.2,yds,-10.19743625,-9.39884184,-8.47738676,climbing,yds,0.99991719,RES-0002 geometry
+yds-5.3,YDS,5.3,yds,-8.47738676,-7.66650629,-6.75733727,climbing,yds,0.99953197,RES-0002 geometry
+yds-5.4,YDS,5.4,yds,-6.75733727,-5.89731253,-5.03728778,climbing,yds,0.99726071,RES-0002 geometry
+yds-5.5,YDS,5.5,yds,-5.03728778,-4.12811877,-3.31723830,climbing,yds,0.98414235,RES-0002 geometry
+yds-5.6,YDS,5.6,yds,-3.31723830,-2.36945593,-1.38218262,climbing,yds,0.91446831,RES-0002 geometry
+yds-5.7,YDS,5.7,yds,-1.38218262,-0.46072754,0.55287305,climbing,yds,0.61318675,RES-0002 geometry
+yds-5.8,YDS,5.8,yds,0.55287305,1.47432813,2.39578321,climbing,yds,0.18628565,RES-0002 geometry
+yds-5.9,YDS,5.9,yds,2.39578321,3.40938381,4.33083889,climbing,yds,0.03200348,RES-0002 geometry
+yds-5.10a,YDS,5.10a,yds,4.33083889,5.31811219,6.26589456,climbing,yds,0.00487809,RES-0002 geometry
+yds-5.10b,YDS,5.10b,yds,6.26589456,6.60814931,6.95040405,climbing,yds,0.00134751,RES-0002 geometry
+yds-5.10c,YDS,5.10c,yds,6.95040405,7.24877998,7.54364561,climbing,yds,0.00071054,RES-0002 geometry
+yds-5.10d,YDS,5.10d,yds,7.54364561,7.87185913,8.21411388,climbing,yds,0.00038118,RES-0002 geometry
+yds-5.11a,YDS,5.11a,yds,8.21411388,8.53004133,8.84596879,climbing,yds,0.00019741,RES-0002 geometry
+yds-5.11b,YDS,5.11b,yds,8.84596879,9.18822354,9.53047828,climbing,yds,0.00010223,RES-0002 geometry
+yds-5.11c,YDS,5.11c,yds,9.53047828,9.84640574,10.14829197,climbing,yds,0.00005293,RES-0002 geometry
+yds-5.11d,YDS,5.11d,yds,10.14829197,10.46772974,10.79418811,climbing,yds,0.00002844,RES-0002 geometry
+yds-5.12a,YDS,5.12a,yds,10.79418811,11.11011557,11.42604302,climbing,yds,0.00001496,RES-0002 geometry
+yds-5.12b,YDS,5.12b,yds,11.42604302,11.79462506,12.16320709,climbing,yds,0.00000754,RES-0002 geometry
+yds-5.12c,YDS,5.12c,yds,12.16320709,12.53178912,12.90037115,climbing,yds,0.00000361,RES-0002 geometry
+yds-5.12d,YDS,5.12d,yds,12.90037115,13.26895319,13.63753522,climbing,yds,0.00000173,RES-0002 geometry
+yds-5.13a,YDS,5.13a,yds,13.63753522,14.00611725,14.37469929,climbing,yds,0.00000083,RES-0002 geometry
+yds-5.13b,YDS,5.13b,yds,14.37469929,14.74328132,15.11186335,climbing,yds,0.00000040,RES-0002 geometry
+yds-5.13c,YDS,5.13c,yds,15.11186335,15.48044539,15.84902742,climbing,yds,0.00000019,RES-0002 geometry
+yds-5.13d,YDS,5.13d,yds,15.84902742,16.21760945,16.58619148,climbing,yds,0.00000009,RES-0002 geometry
+yds-5.14a,YDS,5.14a,yds,16.58619148,16.95477352,17.32335555,climbing,yds,0.00000004,RES-0002 geometry
+yds-5.14b,YDS,5.14b,yds,17.32335555,17.69193758,18.06051962,climbing,yds,0.00000002,RES-0002 geometry
+yds-5.14c,YDS,5.14c,yds,18.06051962,18.42910165,18.79768368,climbing,yds,0.00000001,RES-0002 geometry
+yds-5.14d,YDS,5.14d,yds,18.79768368,19.16626572,19.53484775,climbing,yds,0.00000000,RES-0002 geometry
+yds-5.15a,YDS,5.15a,yds,19.53484775,19.90342978,20.27201181,climbing,yds,0.00000000,RES-0002 geometry
+yds-5.15b,YDS,5.15b,yds,20.27201181,20.64059385,21.00917588,climbing,yds,0.00000000,RES-0002 geometry
+yds-5.15c,YDS,5.15c,yds,21.00917588,21.37775791,21.74633995,climbing,yds,0.00000000,RES-0002 geometry
+yds-5.15d,YDS,5.15d,yds,21.74633995,22.11492198,22.48350401,climbing,yds,0.00000000,RES-0002 geometry
+nccs-F4,NCCS Scale,F4,nccs,-16.58619148,-13.26895319,-9.95171489,climbing,nccst,0.99999827,RES-0002 geometry
+nccs-F5,NCCS Scale,F5,nccs,-9.95171489,-6.63447659,-3.31723830,climbing,nccst,0.99868746,RES-0002 geometry
+nccs-F6,NCCS Scale,F6,nccs,-3.31723830,-2.10618305,-0.92145508,climbing,nccst,0.89150269,RES-0002 geometry
+nccs-F7,NCCS Scale,F7,nccs,-0.92145508,0.31592746,1.47432813,climbing,nccst,0.42166858,RES-0002 geometry
+nccs-F8,NCCS Scale,F8,nccs,1.47432813,2.63272881,3.87011135,climbing,nccst,0.06706152,RES-0002 geometry
+nccs-F9,NCCS Scale,F9,nccs,3.87011135,5.05483931,6.26589456,climbing,nccst,0.00633797,RES-0002 geometry
+nccs-F10,NCCS Scale,F10,nccs,6.26589456,6.79244032,7.29792425,climbing,nccst,0.00112097,RES-0002 geometry
+nccs-F11,NCCS Scale,F11,nccs,7.29792425,7.79287727,8.31942303,climbing,nccst,0.00041249,RES-0002 geometry
+nccs-F12,NCCS Scale,F12,nccs,8.31942303,8.84596879,9.37251455,climbing,nccst,0.00014394,RES-0002 geometry
+nccs-F13,NCCS Scale,F13,nccs,9.37251455,9.89906031,10.39401333,climbing,nccst,0.00005022,RES-0002 geometry
+nccs-F14,NCCS Scale,F14,nccs,10.39401333,10.89949726,11.42604302,climbing,nccst,0.00001847,RES-0002 geometry
+nccs-F15,NCCS Scale,F15,nccs,11.42604302,12.13485462,12.90037115,climbing,nccst,0.00000537,RES-0002 geometry
+nccs-F16,NCCS Scale,F16,nccs,12.90037115,13.60918276,14.37469929,climbing,nccst,0.00000123,RES-0002 geometry
+fr-1a,French,1a,fr,-16.58619148,-16.21760945,-15.84902742,climbing,fr,0.99999991,RES-0002 geometry
+fr-1a+,French,1a+,fr,-15.84902742,-15.48044539,-15.11186335,climbing,fr,0.99999981,RES-0002 geometry
+fr-1b,French,1b,fr,-15.11186335,-14.74328132,-14.37469929,climbing,fr,0.99999960,RES-0002 geometry
+fr-1b+,French,1b+,fr,-14.37469929,-14.00611725,-13.63753522,climbing,fr,0.99999917,RES-0002 geometry
+fr-1c,French,1c,fr,-13.63753522,-13.26895319,-12.90037115,climbing,fr,0.99999827,RES-0002 geometry
+fr-1c+,French,1c+,fr,-12.90037115,-12.53178912,-12.16320709,climbing,fr,0.99999639,RES-0002 geometry
+fr-2a,French,2a,fr,-12.16320709,-11.79462506,-11.42604302,climbing,fr,0.99999246,RES-0002 geometry
+fr-2a+,French,2a+,fr,-11.42604302,-11.05746099,-10.68887896,climbing,fr,0.99998423,RES-0002 geometry
+fr-2b,French,2b,fr,-10.68887896,-10.32029692,-9.95171489,climbing,fr,0.99996704,RES-0002 geometry
+fr-2b+,French,2b+,fr,-9.95171489,-9.58313286,-9.21455082,climbing,fr,0.99993112,RES-0002 geometry
+fr-2c,French,2c,fr,-9.21455082,-8.84596879,-8.47738676,climbing,fr,0.99985606,RES-0002 geometry
+fr-2c+,French,2c+,fr,-8.47738676,-8.10880473,-7.74022269,climbing,fr,0.99969921,RES-0002 geometry
+fr-3a,French,3a,fr,-7.74022269,-7.37164066,-7.00305863,climbing,fr,0.99937156,RES-0002 geometry
+fr-3a+,French,3a+,fr,-7.00305863,-6.63447659,-6.26589456,climbing,fr,0.99868746,RES-0002 geometry
+fr-3b,French,3b,fr,-6.26589456,-5.89731253,-5.52873049,climbing,fr,0.99726071,RES-0002 geometry
+fr-3b+,French,3b+,fr,-5.52873049,-5.16014846,-4.79156643,climbing,fr,0.99429192,RES-0002 geometry
+fr-3c,French,3c,fr,-4.79156643,-4.42298440,-4.05440236,climbing,fr,0.98814388,RES-0002 geometry
+fr-3c+,French,3c+,fr,-4.05440236,-3.68582033,-3.31723830,climbing,fr,0.97553686,RES-0002 geometry
+fr-4a,French,4a,fr,-3.31723830,-2.94865626,-2.58007423,climbing,fr,0.95019994,RES-0002 geometry
+fr-4a+,French,4a+,fr,-2.58007423,-2.21149220,-1.84291016,climbing,fr,0.90127678,RES-0002 geometry
+fr-4b,French,4b,fr,-1.84291016,-1.47432813,-1.10574610,climbing,fr,0.81371435,RES-0002 geometry
+fr-4b+,French,4b+,fr,-1.10574610,-0.73716407,-0.36858203,climbing,fr,0.67637540,RES-0002 geometry
+fr-4c,French,4c,fr,-0.36858203,0.00000000,0.36858203,climbing,fr,0.50000000,RES-0002 geometry
+fr-4c+,French,4c+,fr,0.36858203,0.73716407,1.10574610,climbing,fr,0.32362460,RES-0002 geometry
+fr-5a,French,5a,fr,1.10574610,1.47432813,1.84291016,climbing,fr,0.18628565,RES-0002 geometry
+fr-5a+,French,5a+,fr,1.84291016,2.21149220,2.58007423,climbing,fr,0.09872322,RES-0002 geometry
+fr-5b,French,5b,fr,2.58007423,2.94865626,3.31723830,climbing,fr,0.04980006,RES-0002 geometry
+fr-5b+,French,5b+,fr,3.31723830,3.68582033,4.05440236,climbing,fr,0.02446314,RES-0002 geometry
+fr-5c,French,5c,fr,4.05440236,4.42298440,4.79156643,climbing,fr,0.01185612,RES-0002 geometry
+fr-5c+,French,5c+,fr,4.79156643,5.16014846,5.52873049,climbing,fr,0.00570808,RES-0002 geometry
+fr-6a,French,6a,fr,5.52873049,5.89731253,6.26589456,climbing,fr,0.00273929,RES-0002 geometry
+fr-6a+,French,6a+,fr,6.26589456,6.63447659,7.00305863,climbing,fr,0.00131254,RES-0002 geometry
+fr-6b,French,6b,fr,7.00305863,7.37164066,7.74022269,climbing,fr,0.00062844,RES-0002 geometry
+fr-6b+,French,6b+,fr,7.74022269,8.10880473,8.47738676,climbing,fr,0.00030079,RES-0002 geometry
+fr-6c,French,6c,fr,8.47738676,8.84596879,9.21455082,climbing,fr,0.00014394,RES-0002 geometry
+fr-6c+,French,6c+,fr,9.21455082,9.58313286,9.95171489,climbing,fr,0.00006888,RES-0002 geometry
+fr-7a,French,7a,fr,9.95171489,10.32029692,10.68887896,climbing,fr,0.00003296,RES-0002 geometry
+fr-7a+,French,7a+,fr,10.68887896,11.05746099,11.42604302,climbing,fr,0.00001577,RES-0002 geometry
+fr-7b,French,7b,fr,11.42604302,11.79462506,12.16320709,climbing,fr,0.00000754,RES-0002 geometry
+fr-7b+,French,7b+,fr,12.16320709,12.53178912,12.90037115,climbing,fr,0.00000361,RES-0002 geometry
+fr-7c,French,7c,fr,12.90037115,13.26895319,13.63753522,climbing,fr,0.00000173,RES-0002 geometry
+fr-7c+,French,7c+,fr,13.63753522,14.00611725,14.37469929,climbing,fr,0.00000083,RES-0002 geometry
+fr-8a,French,8a,fr,14.37469929,14.74328132,15.11186335,climbing,fr,0.00000040,RES-0002 geometry
+fr-8a+,French,8a+,fr,15.11186335,15.48044539,15.84902742,climbing,fr,0.00000019,RES-0002 geometry
+fr-8b,French,8b,fr,15.84902742,16.21760945,16.58619148,climbing,fr,0.00000009,RES-0002 geometry
+fr-8b+,French,8b+,fr,16.58619148,16.95477352,17.32335555,climbing,fr,0.00000004,RES-0002 geometry
+fr-8c,French,8c,fr,17.32335555,17.69193758,18.06051962,climbing,fr,0.00000002,RES-0002 geometry
+fr-8c+,French,8c+,fr,18.06051962,18.42910165,18.79768368,climbing,fr,0.00000001,RES-0002 geometry
+fr-9a,French,9a,fr,18.79768368,19.16626572,19.53484775,climbing,fr,0.00000000,RES-0002 geometry
+fr-9a+,French,9a+,fr,19.53484775,19.90342978,20.27201181,climbing,fr,0.00000000,RES-0002 geometry
+fr-9b,French,9b,fr,20.27201181,20.64059385,21.00917588,climbing,fr,0.00000000,RES-0002 geometry
+fr-9b+,French,9b+,fr,21.00917588,21.37775791,21.74633995,climbing,fr,0.00000000,RES-0002 geometry
+fr-9c,French,9c,fr,21.74633995,22.11492198,22.48350401,climbing,fr,0.00000000,RES-0002 geometry
+ukt-1a,British Tech.,1a,ukt,-16.58619148,-15.97188810,-15.25929617,climbing,ukt,0.99999988,RES-0002 geometry
+ukt-1b,British Tech.,1b,ukt,-15.25929617,-14.62042064,-13.93240085,climbing,ukt,0.99999955,RES-0002 geometry
+ukt-1c,British Tech.,1c,ukt,-13.93240085,-13.26895319,-12.60550553,climbing,ukt,0.99999827,RES-0002 geometry
+ukt-2a,British Tech.,2a,ukt,-12.60550553,-11.91748573,-11.27861021,climbing,ukt,0.99999333,RES-0002 geometry
+ukt-2b,British Tech.,2b,ukt,-11.27861021,-10.56601828,-9.95171489,climbing,ukt,0.99997422,RES-0002 geometry
+ukt-2c,British Tech.,2c,ukt,-9.95171489,-9.33741150,-8.62481957,climbing,ukt,0.99991194,RES-0002 geometry
+ukt-3a,British Tech.,3a,ukt,-8.62481957,-7.98594405,-7.29792425,climbing,ukt,0.99965990,RES-0002 geometry
+ukt-3b,British Tech.,3b,ukt,-7.29792425,-6.63447659,-5.97102893,climbing,ukt,0.99868746,RES-0002 geometry
+ukt-3c,British Tech.,3c,ukt,-5.97102893,-5.28300914,-4.64413362,climbing,ukt,0.99494852,RES-0002 geometry
+ukt-4a,British Tech.,4a,ukt,-4.64413362,-3.93154169,-3.31723830,climbing,ukt,0.98076387,RES-0002 geometry
+ukt-4b,British Tech.,4b,ukt,-3.31723830,-1.70469190,-0.15796373,climbing,ukt,0.84614653,RES-0002 geometry
+ukt-4c,British Tech.,4c,ukt,-0.15796373,1.47432813,3.10661999,climbing,ukt,0.18628565,RES-0002 geometry
+ukt-5a,British Tech.,5a,ukt,3.10661999,4.65334817,6.26589456,climbing,ukt,0.00943968,RES-0002 geometry
+ukt-5b,British Tech.,5b,ukt,6.26589456,7.12591930,7.95084100,climbing,ukt,0.00080335,RES-0002 geometry
+ukt-5c,British Tech.,5c,ukt,7.95084100,8.84596879,9.74109659,climbing,ukt,0.00014394,RES-0002 geometry
+ukt-6a,British Tech.,6a,ukt,9.74109659,10.56601828,11.42604302,climbing,ukt,0.00002578,RES-0002 geometry
+ukt-6b,British Tech.,6b,ukt,11.42604302,12.37821327,13.35401058,climbing,ukt,0.00000421,RES-0002 geometry
+ukt-6c,British Tech.,6c,ukt,13.35401058,14.37469929,15.35758471,climbing,ukt,0.00000057,RES-0002 geometry
+ukt-7a,British Tech.,7a,ukt,15.35758471,16.33101931,17.32335555,climbing,ukt,0.00000008,RES-0002 geometry
+ukt-7b,British Tech.,7b,ukt,17.32335555,18.20795243,19.06095656,climbing,ukt,0.00000001,RES-0002 geometry
+ukt-7c,British Tech.,7c,ukt,19.06095656,19.92975707,20.79855758,climbing,ukt,0.00000000,RES-0002 geometry
+uiaa-1-,UIAA,1-,uiaa,-16.58619148,-16.03331843,-15.40672898,climbing,uiaa,0.99999989,RES-0002 geometry
+uiaa-1,UIAA,1,uiaa,-15.40672898,-14.80471166,-14.22726647,climbing,uiaa,0.99999963,RES-0002 geometry
+uiaa-1+,UIAA,1+,uiaa,-14.22726647,-13.57610488,-13.02323183,climbing,uiaa,0.99999873,RES-0002 geometry
+uiaa-2-,UIAA,2-,uiaa,-13.02323183,-12.38435631,-11.79462506,climbing,uiaa,0.99999582,RES-0002 geometry
+uiaa-2,UIAA,2,uiaa,-11.79462506,-11.20489380,-10.56601828,climbing,uiaa,0.99998639,RES-0002 geometry
+uiaa-2+,UIAA,2+,uiaa,-10.56601828,-9.95171489,-9.33741150,climbing,uiaa,0.99995236,RES-0002 geometry
+uiaa-3-,UIAA,3-,uiaa,-9.33741150,-8.69853598,-8.10880473,climbing,uiaa,0.99983320,RES-0002 geometry
+uiaa-3,UIAA,3,uiaa,-8.10880473,-7.51907347,-6.88019795,climbing,uiaa,0.99945766,RES-0002 geometry
+uiaa-3+,UIAA,3+,uiaa,-6.88019795,-6.32732490,-5.67616331,climbing,uiaa,0.99821638,RES-0002 geometry
+uiaa-4-,UIAA,4-,uiaa,-5.67616331,-5.09871812,-4.49670080,climbing,uiaa,0.99393247,RES-0002 geometry
+uiaa-4,UIAA,4,uiaa,-4.49670080,-3.87011135,-3.31723830,climbing,uiaa,0.97957004,RES-0002 geometry
+uiaa-4+,UIAA,4+,uiaa,-3.31723830,-2.67221974,-1.94821932,climbing,uiaa,0.93536736,RES-0002 geometry
+uiaa-5-,UIAA,5-,uiaa,-1.94821932,-1.24396436,-0.55287305,climbing,uiaa,0.77625331,RES-0002 geometry
+uiaa-5,UIAA,5,uiaa,-0.55287305,0.15796373,0.82930957,climbing,uiaa,0.46059098,RES-0002 geometry
+uiaa-5+,UIAA,5+,uiaa,0.82930957,1.47432813,2.11934669,climbing,uiaa,0.18628565,RES-0002 geometry
+uiaa-6-,UIAA,6-,uiaa,2.11934669,2.79069254,3.50152931,climbing,uiaa,0.05782921,RES-0002 geometry
+uiaa-6,UIAA,6,uiaa,3.50152931,4.19262063,4.89687558,climbing,uiaa,0.01488183,RES-0002 geometry
+uiaa-6+,UIAA,6+,uiaa,4.89687558,5.62087600,6.26589456,climbing,uiaa,0.00360840,RES-0002 geometry
+uiaa-7-,UIAA,7-,uiaa,6.26589456,6.73978575,7.19963571,climbing,uiaa,0.00118150,RES-0002 geometry
+uiaa-7,UIAA,7,uiaa,7.19963571,7.64193415,8.10880473,climbing,uiaa,0.00047967,RES-0002 geometry
+uiaa-7+,UIAA,7+,uiaa,8.10880473,8.58269591,9.05658710,climbing,uiaa,0.00018728,RES-0002 geometry
+uiaa-8-,UIAA,8-,uiaa,9.05658710,9.53047828,10.00085916,climbing,uiaa,0.00007260,RES-0002 geometry
+uiaa-8,UIAA,8,uiaa,10.00085916,10.44315760,10.89949726,climbing,uiaa,0.00002915,RES-0002 geometry
+uiaa-8+,UIAA,8+,uiaa,10.89949726,11.37338845,11.87968245,climbing,uiaa,0.00001150,RES-0002 geometry
+uiaa-9-,UIAA,9-,uiaa,11.87968245,12.31678294,12.77751048,climbing,uiaa,0.00000448,RES-0002 geometry
+uiaa-9,UIAA,9,uiaa,12.77751048,13.24060072,13.69896556,climbing,uiaa,0.00000178,RES-0002 geometry
+uiaa-9+,UIAA,9+,uiaa,13.69896556,14.15969310,14.60151900,climbing,uiaa,0.00000071,RES-0002 geometry
+uiaa-10-,UIAA,10-,uiaa,14.60151900,15.02680596,15.48044539,climbing,uiaa,0.00000030,RES-0002 geometry
+uiaa-10,UIAA,10,uiaa,15.48044539,15.96243727,16.41607670,climbing,uiaa,0.00000012,RES-0002 geometry
+uiaa-10+,UIAA,10+,uiaa,16.41607670,16.86262801,17.32335555,climbing,uiaa,0.00000005,RES-0002 geometry
+uiaa-11-,UIAA,11-,uiaa,17.32335555,17.77091945,18.20795243,climbing,uiaa,0.00000002,RES-0002 geometry
+uiaa-11,UIAA,11,uiaa,18.20795243,18.60110660,19.00830199,climbing,uiaa,0.00000001,RES-0002 geometry
+uiaa-11+,UIAA,11+,uiaa,19.00830199,19.45586588,19.90342978,climbing,uiaa,0.00000000,RES-0002 geometry
+uiaa-12-,UIAA,12-,uiaa,19.90342978,20.35099368,20.79855758,climbing,uiaa,0.00000000,RES-0002 geometry
+uiaa-12,UIAA,12,uiaa,20.79855758,21.20575296,21.59890713,climbing,uiaa,0.00000000,RES-0002 geometry
+uiaa-12+,UIAA,12+,uiaa,21.59890713,22.03594012,22.48350401,climbing,uiaa,0.00000000,RES-0002 geometry
+sa-1,South African,1,sa,-16.58619148,-16.09474877,-15.55416179,climbing,sa,0.99999990,RES-0002 geometry
+sa-2,South African,2,sa,-15.55416179,-14.92757234,-14.37469929,climbing,sa,0.99999967,RES-0002 geometry
+sa-3,South African,3,sa,-14.37469929,-13.78496803,-13.26895319,climbing,sa,0.99999897,RES-0002 geometry
+sa-4,South African,4,sa,-13.26895319,-12.75293834,-12.16320709,climbing,sa,0.99999711,RES-0002 geometry
+sa-5,South African,5,sa,-12.16320709,-11.61033404,-10.98374458,climbing,sa,0.99999093,RES-0002 geometry
+sa-6,South African,6,sa,-10.98374458,-10.44315760,-9.95171489,climbing,sa,0.99997085,RES-0002 geometry
+sa-7,South African,7,sa,-9.95171489,-9.46027218,-8.91968520,climbing,sa,0.99992212,RES-0002 geometry
+sa-8,South African,8,sa,-8.91968520,-8.29309574,-7.74022269,climbing,sa,0.99974982,RES-0002 geometry
+sa-9,South African,9,sa,-7.74022269,-7.15049144,-6.63447659,climbing,sa,0.99921614,RES-0002 geometry
+sa-10,South African,10,sa,-6.63447659,-6.11846175,-5.52873049,climbing,sa,0.99780300,RES-0002 geometry
+sa-11,South African,11,sa,-5.52873049,-4.97585745,-4.34926799,climbing,sa,0.99314472,RES-0002 geometry
+sa-12,South African,12,sa,-4.34926799,-3.80868101,-3.31723830,climbing,sa,0.97830376,RES-0002 geometry
+sa-13,South African,13,sa,-3.31723830,-2.67221974,-1.94821932,climbing,sa,0.93536736,RES-0002 geometry
+sa-14,South African,14,sa,-1.94821932,-1.24396436,-0.55287305,climbing,sa,0.77625331,RES-0002 geometry
+sa-15,South African,15,sa,-0.55287305,0.15796373,0.82930957,climbing,sa,0.46059098,RES-0002 geometry
+sa-16,South African,16,sa,0.82930957,1.47432813,2.11934669,climbing,sa,0.18628565,RES-0002 geometry
+sa-17,South African,17,sa,2.11934669,2.79069254,3.50152931,climbing,sa,0.05782921,RES-0002 geometry
+sa-18,South African,18,sa,3.50152931,4.19262063,4.89687558,climbing,sa,0.01488183,RES-0002 geometry
+sa-19,South African,19,sa,4.89687558,5.62087600,6.26589456,climbing,sa,0.00360840,RES-0002 geometry
+sa-20,South African,20,sa,6.26589456,6.63447659,7.00305863,climbing,sa,0.00131254,RES-0002 geometry
+sa-21,South African,21,sa,7.00305863,7.37164066,7.74022269,climbing,sa,0.00062844,RES-0002 geometry
+sa-22,South African,22,sa,7.74022269,8.10880473,8.47738676,climbing,sa,0.00030079,RES-0002 geometry
+sa-23,South African,23,sa,8.47738676,8.84596879,9.21455082,climbing,sa,0.00014394,RES-0002 geometry
+sa-24,South African,24,sa,9.21455082,9.58313286,9.95171489,climbing,sa,0.00006888,RES-0002 geometry
+sa-25,South African,25,sa,9.95171489,10.32029692,10.68887896,climbing,sa,0.00003296,RES-0002 geometry
+sa-26,South African,26,sa,10.68887896,11.05746099,11.42604302,climbing,sa,0.00001577,RES-0002 geometry
+sa-27,South African,27,sa,11.42604302,11.79462506,12.16320709,climbing,sa,0.00000754,RES-0002 geometry
+sa-28,South African,28,sa,12.16320709,12.53178912,12.90037115,climbing,sa,0.00000361,RES-0002 geometry
+sa-29,South African,29,sa,12.90037115,13.26895319,13.63753522,climbing,sa,0.00000173,RES-0002 geometry
+sa-30,South African,30,sa,13.63753522,14.00611725,14.37469929,climbing,sa,0.00000083,RES-0002 geometry
+sa-31,South African,31,sa,14.37469929,14.74328132,15.11186335,climbing,sa,0.00000040,RES-0002 geometry
+sa-32,South African,32,sa,15.11186335,15.48044539,15.84902742,climbing,sa,0.00000019,RES-0002 geometry
+sa-33,South African,33,sa,15.84902742,16.21760945,16.58619148,climbing,sa,0.00000009,RES-0002 geometry
+sa-34,South African,34,sa,16.58619148,16.95477352,17.32335555,climbing,sa,0.00000004,RES-0002 geometry
+sa-35,South African,35,sa,17.32335555,17.69193758,18.06051962,climbing,sa,0.00000002,RES-0002 geometry
+sa-36,South African,36,sa,18.06051962,18.42910165,18.79768368,climbing,sa,0.00000001,RES-0002 geometry
+sa-37,South African,37,sa,18.79768368,19.16626572,19.53484775,climbing,sa,0.00000000,RES-0002 geometry
+sa-38,South African,38,sa,19.53484775,19.90342978,20.27201181,climbing,sa,0.00000000,RES-0002 geometry
+sa-39,South African,39,sa,20.27201181,20.64059385,21.00917588,climbing,sa,0.00000000,RES-0002 geometry
+sa-40,South African,40,sa,21.00917588,21.37775791,21.74633995,climbing,sa,0.00000000,RES-0002 geometry
+oldsa-A1,Old South African,A1,oldsa,-16.58619148,-16.21760945,-15.84902742,climbing,oldsa,0.99999991,RES-0002 geometry
+oldsa-A2,Old South African,A2,oldsa,-15.84902742,-15.33301257,-14.86614200,climbing,oldsa,0.99999978,RES-0002 geometry
+oldsa-A3,Old South African,A3,oldsa,-14.86614200,-14.49755996,-14.07983366,climbing,oldsa,0.99999949,RES-0002 geometry
+oldsa-B1,Old South African,B1,oldsa,-14.07983366,-13.63753522,-13.26895319,climbing,oldsa,0.99999881,RES-0002 geometry
+oldsa-B2,Old South African,B2,oldsa,-13.26895319,-12.90037115,-12.45807271,climbing,oldsa,0.99999750,RES-0002 geometry
+oldsa-B3,Old South African,B3,oldsa,-12.45807271,-11.97891607,-11.54890370,climbing,oldsa,0.99999372,RES-0002 geometry
+oldsa-C1,Old South African,C1,oldsa,-11.54890370,-11.13117740,-10.68887896,climbing,oldsa,0.99998535,RES-0002 geometry
+oldsa-C2,Old South African,C2,oldsa,-10.68887896,-10.32029692,-9.95171489,climbing,oldsa,0.99996704,RES-0002 geometry
+oldsa-C3,Old South African,C3,oldsa,-9.95171489,-9.58313286,-9.21455082,climbing,oldsa,0.99993112,RES-0002 geometry
+oldsa-D1,Old South African,D1,oldsa,-9.21455082,-8.69853598,-8.23166540,climbing,oldsa,0.99983320,RES-0002 geometry
+oldsa-D2,Old South African,D2,oldsa,-8.23166540,-7.86308337,-7.44535707,climbing,oldsa,0.99961546,RES-0002 geometry
+oldsa-D3,Old South African,D3,oldsa,-7.44535707,-7.00305863,-6.63447659,climbing,oldsa,0.99909173,RES-0002 geometry
+oldsa-E1,Old South African,E1,oldsa,-6.63447659,-6.26589456,-5.82359612,climbing,oldsa,0.99810359,RES-0002 geometry
+oldsa-E2,Old South African,E2,oldsa,-5.82359612,-5.34443948,-4.91442711,climbing,oldsa,0.99524806,RES-0002 geometry
+oldsa-E3,Old South African,E3,oldsa,-4.91442711,-4.49670080,-4.05440236,climbing,oldsa,0.98897715,RES-0002 geometry
+oldsa-F1,Old South African,F1,oldsa,-4.05440236,-3.68582033,-3.31723830,climbing,oldsa,0.97553686,RES-0002 geometry
+oldsa-F2,Old South African,F2,oldsa,-3.31723830,-2.10618305,-0.92145508,climbing,oldsa,0.89150269,RES-0002 geometry
+oldsa-F3,Old South African,F3,oldsa,-0.92145508,0.31592746,1.47432813,climbing,oldsa,0.42166858,RES-0002 geometry
+oldsa-G1,Old South African,G1,oldsa,1.47432813,2.63272881,3.87011135,climbing,oldsa,0.06706152,RES-0002 geometry
+oldsa-G2,Old South African,G2,oldsa,3.87011135,5.05483931,6.26589456,climbing,oldsa,0.00633797,RES-0002 geometry
+oldsa-G3,Old South African,G3,oldsa,6.26589456,6.92407676,7.54364561,climbing,oldsa,0.00098284,RES-0002 geometry
+oldsa-H1,Old South African,H1,oldsa,7.54364561,8.18778659,8.84596879,climbing,oldsa,0.00027795,RES-0002 geometry
+oldsa-H2,Old South African,H2,oldsa,8.84596879,9.50415099,10.14829197,climbing,oldsa,0.00007454,RES-0002 geometry
+oldsa-H3,Old South African,H3,oldsa,10.14829197,10.76786082,11.42604302,climbing,oldsa,0.00002107,RES-0002 geometry
+oldsa-I1,Old South African,I1,oldsa,11.42604302,12.13485462,12.90037115,climbing,oldsa,0.00000537,RES-0002 geometry
+oldsa-I2,Old South African,I2,oldsa,12.90037115,13.60918276,14.37469929,climbing,oldsa,0.00000123,RES-0002 geometry
+oldsa-I3,Old South African,I3,oldsa,14.37469929,15.08351089,15.84902742,climbing,oldsa,0.00000028,RES-0002 geometry
+oldsa-J1,Old South African,J1,oldsa,15.84902742,16.55783902,17.32335555,climbing,oldsa,0.00000006,RES-0002 geometry
+oldsa-J2,Old South African,J2,oldsa,17.32335555,17.71826487,18.10966389,climbing,oldsa,0.00000002,RES-0002 geometry
+oldsa-J3,Old South African,J3,oldsa,18.10966389,18.45367378,18.79768368,climbing,oldsa,0.00000001,RES-0002 geometry
+sx-I,Saxon,I,sx,-16.58619148,-14.43612963,-12.16320709,climbing,sx,0.99999946,RES-0002 geometry
+sx-II,Saxon,II,sx,-12.16320709,-9.95171489,-7.74022269,climbing,sx,0.99995236,RES-0002 geometry
+sx-III,Saxon,III,sx,-7.74022269,-5.46730016,-3.31723830,climbing,sx,0.99579514,RES-0002 geometry
+sx-IV,Saxon,IV,sx,-3.31723830,-2.52741965,-1.65861915,climbing,sx,0.92604182,RES-0002 geometry
+sx-V,Saxon,V,sx,-1.65861915,-0.92145508,-0.15796373,climbing,sx,0.71533850,RES-0002 geometry
+sx-VI,Saxon,VI,sx,-0.15796373,0.69109131,1.47432813,climbing,sx,0.33379035,RES-0002 geometry
+sx-VIIa,Saxon,VIIa,sx,1.47432813,2.25756495,3.10661999,climbing,sx,0.09469892,RES-0002 geometry
+sx-VIIb,Saxon,VIIb,sx,3.10661999,3.87011135,4.60727541,climbing,sx,0.02042996,RES-0002 geometry
+sx-VIIc,Saxon,VIIc,sx,4.60727541,5.47607592,6.26589456,climbing,sx,0.00416828,RES-0002 geometry
+sx-VIIIa,Saxon,VIIIa,sx,6.26589456,6.71345846,7.15049144,climbing,sx,0.00121298,RES-0002 geometry
+sx-VIIIb,Saxon,VIIIb,sx,7.15049144,7.54364561,7.95084100,climbing,sx,0.00052918,RES-0002 geometry
+sx-VIIIc,Saxon,VIIIc,sx,7.95084100,8.39840489,8.84596879,climbing,sx,0.00022518,RES-0002 geometry
+sx-IXa,Saxon,IXa,sx,8.84596879,9.29353269,9.74109659,climbing,sx,0.00009201,RES-0002 geometry
+sx-IXb,Saxon,IXb,sx,9.74109659,10.14829197,10.54144614,climbing,sx,0.00003914,RES-0002 geometry
+sx-IXc,Saxon,IXc,sx,10.54144614,10.97847913,11.42604302,climbing,sx,0.00001706,RES-0002 geometry
+sx-Xa,Saxon,Xa,sx,11.42604302,11.90803491,12.40892844,climbing,sx,0.00000674,RES-0002 geometry
+sx-Xb,Saxon,Xb,sx,12.40892844,12.90037115,13.35401058,climbing,sx,0.00000250,RES-0002 geometry
+sx-Xc,Saxon,Xc,sx,13.35401058,13.85254141,14.37469929,climbing,sx,0.00000096,RES-0002 geometry
+sx-XIa,Saxon,XIa,sx,14.37469929,14.85669118,15.35758471,climbing,sx,0.00000035,RES-0002 geometry
+sx-XIb,Saxon,XIb,sx,15.35758471,15.84902742,16.30266684,climbing,sx,0.00000013,RES-0002 geometry
+sx-XIc,Saxon,XIc,sx,16.30266684,16.80119767,17.32335555,climbing,sx,0.00000005,RES-0002 geometry
+sx-XIIa,Saxon,XIIa,sx,17.32335555,17.77091945,18.20795243,climbing,sx,0.00000002,RES-0002 geometry
+sx-XIIb,Saxon,XIIb,sx,18.20795243,18.60110660,19.00830199,climbing,sx,0.00000001,RES-0002 geometry
+sx-XIIc,Saxon,XIIc,sx,19.00830199,19.45586588,19.90342978,climbing,sx,0.00000000,RES-0002 geometry
+sx-XIIIa,Saxon,XIIIa,sx,19.90342978,20.35099368,20.79855758,climbing,sx,0.00000000,RES-0002 geometry
+sx-XIIIb,Saxon,XIIIb,sx,20.79855758,21.20575296,21.59890713,climbing,sx,0.00000000,RES-0002 geometry
+sx-XIIIc,Saxon,XIIIc,sx,21.59890713,22.03594012,22.48350401,climbing,sx,0.00000000,RES-0002 geometry
+fin-1-,Finnish,1-,fin,-16.58619148,-16.03331843,-15.40672898,climbing,fin,0.99999989,RES-0002 geometry
+fin-1,Finnish,1,fin,-15.40672898,-14.80471166,-14.22726647,climbing,fin,0.99999963,RES-0002 geometry
+fin-1+,Finnish,1+,fin,-14.22726647,-13.57610488,-13.02323183,climbing,fin,0.99999873,RES-0002 geometry
+fin-2-,Finnish,2-,fin,-13.02323183,-12.38435631,-11.79462506,climbing,fin,0.99999582,RES-0002 geometry
+fin-2,Finnish,2,fin,-11.79462506,-11.20489380,-10.56601828,climbing,fin,0.99998639,RES-0002 geometry
+fin-2+,Finnish,2+,fin,-10.56601828,-9.95171489,-9.33741150,climbing,fin,0.99995236,RES-0002 geometry
+fin-3-,Finnish,3-,fin,-9.33741150,-8.69853598,-8.10880473,climbing,fin,0.99983320,RES-0002 geometry
+fin-3,Finnish,3,fin,-8.10880473,-7.51907347,-6.88019795,climbing,fin,0.99945766,RES-0002 geometry
+fin-3+,Finnish,3+,fin,-6.88019795,-6.32732490,-5.67616331,climbing,fin,0.99821638,RES-0002 geometry
+fin-4-,Finnish,4-,fin,-5.67616331,-5.09871812,-4.49670080,climbing,fin,0.99393247,RES-0002 geometry
+fin-4,Finnish,4,fin,-4.49670080,-3.87011135,-3.31723830,climbing,fin,0.97957004,RES-0002 geometry
+fin-4+,Finnish,4+,fin,-3.31723830,-2.58007423,-1.75076466,climbing,fin,0.92956813,RES-0002 geometry
+fin-5-,Finnish,5-,fin,-1.75076466,-0.96752784,-0.15796373,climbing,fin,0.72462647,RES-0002 geometry
+fin-5,Finnish,5,fin,-0.15796373,0.64501856,1.38218262,climbing,fin,0.34411297,RES-0002 geometry
+fin-5+,Finnish,5+,fin,1.38218262,2.73803796,4.14654787,climbing,fin,0.06076579,RES-0002 geometry
+fin-6-,Finnish,6-,fin,4.14654787,5.52873049,6.58182202,climbing,fin,0.00395532,RES-0002 geometry
+fin-6,Finnish,6,fin,6.58182202,7.10134717,7.59278988,climbing,fin,0.00082332,RES-0002 geometry
+fin-6+,Finnish,6+,fin,7.59278988,8.13513201,8.68800506,climbing,fin,0.00029297,RES-0002 geometry
+fin-7-,Finnish,7-,fin,8.68800506,9.21455082,9.74109659,climbing,fin,0.00009957,RES-0002 geometry
+fin-7,Finnish,7,fin,9.74109659,10.27115265,10.79418811,climbing,fin,0.00003462,RES-0002 geometry
+fin-7+,Finnish,7+,fin,10.79418811,11.32073387,11.87968245,climbing,fin,0.00001212,RES-0002 geometry
+fin-8-,Finnish,8-,fin,11.87968245,12.16320709,12.47035878,climbing,fin,0.00000522,RES-0002 geometry
+fin-8,Finnish,8,fin,12.47035878,12.77751048,13.07048594,climbing,fin,0.00000282,RES-0002 geometry
+fin-8+,Finnish,8+,fin,13.07048594,13.38236304,13.69896556,climbing,fin,0.00000154,RES-0002 geometry
+fin-9-,Finnish,9-,fin,13.69896556,14.00611725,14.31326895,climbing,fin,0.00000083,RES-0002 geometry
+fin-9,Finnish,9,fin,14.31326895,14.60151900,14.88504364,climbing,fin,0.00000046,RES-0002 geometry
+fin-9+,Finnish,9+,fin,14.88504364,15.17329369,15.48044539,climbing,fin,0.00000026,RES-0002 geometry
+fin-10-,Finnish,10-,fin,15.48044539,15.81831225,16.13255206,climbing,fin,0.00000013,RES-0002 geometry
+fin-10,Finnish,10,fin,16.13255206,16.41607670,16.70905216,climbing,fin,0.00000007,RES-0002 geometry
+fin-10+,Finnish,10+,fin,16.70905216,17.01620386,17.32335555,climbing,fin,0.00000004,RES-0002 geometry
+fin-11-,Finnish,11-,fin,17.32335555,17.77091945,18.20795243,climbing,fin,0.00000002,RES-0002 geometry
+fin-11,Finnish,11,fin,18.20795243,18.60110660,19.00830199,climbing,fin,0.00000001,RES-0002 geometry
+fin-11+,Finnish,11+,fin,19.00830199,19.45586588,19.90342978,climbing,fin,0.00000000,RES-0002 geometry
+fin-12-,Finnish,12-,fin,19.90342978,20.35099368,20.79855758,climbing,fin,0.00000000,RES-0002 geometry
+fin-12,Finnish,12,fin,20.79855758,21.20575296,21.59890713,climbing,fin,0.00000000,RES-0002 geometry
+fin-12+,Finnish,12+,fin,21.59890713,22.03594012,22.48350401,climbing,fin,0.00000000,RES-0002 geometry
+nwg-1-,Norwegian,1-,nwg,-16.58619148,-16.03331843,-15.40672898,climbing,nwg,0.99999989,RES-0002 geometry
+nwg-1,Norwegian,1,nwg,-15.40672898,-14.80471166,-14.22726647,climbing,nwg,0.99999963,RES-0002 geometry
+nwg-1+,Norwegian,1+,nwg,-14.22726647,-13.57610488,-13.02323183,climbing,nwg,0.99999873,RES-0002 geometry
+nwg-2-,Norwegian,2-,nwg,-13.02323183,-12.38435631,-11.79462506,climbing,nwg,0.99999582,RES-0002 geometry
+nwg-2,Norwegian,2,nwg,-11.79462506,-11.20489380,-10.56601828,climbing,nwg,0.99998639,RES-0002 geometry
+nwg-2+,Norwegian,2+,nwg,-10.56601828,-9.95171489,-9.33741150,climbing,nwg,0.99995236,RES-0002 geometry
+nwg-3-,Norwegian,3-,nwg,-9.33741150,-8.69853598,-8.10880473,climbing,nwg,0.99983320,RES-0002 geometry
+nwg-3,Norwegian,3,nwg,-8.10880473,-7.51907347,-6.88019795,climbing,nwg,0.99945766,RES-0002 geometry
+nwg-3+,Norwegian,3+,nwg,-6.88019795,-6.32732490,-5.67616331,climbing,nwg,0.99821638,RES-0002 geometry
+nwg-4-,Norwegian,4-,nwg,-5.67616331,-5.09871812,-4.49670080,climbing,nwg,0.99393247,RES-0002 geometry
+nwg-4,Norwegian,4,nwg,-4.49670080,-3.87011135,-3.31723830,climbing,nwg,0.97957004,RES-0002 geometry
+nwg-4+,Norwegian,4+,nwg,-3.31723830,-2.58007423,-1.75076466,climbing,nwg,0.92956813,RES-0002 geometry
+nwg-5-,Norwegian,5-,nwg,-1.75076466,-0.96752784,-0.15796373,climbing,nwg,0.72462647,RES-0002 geometry
+nwg-5,Norwegian,5,nwg,-0.15796373,0.64501856,1.38218262,climbing,nwg,0.34411297,RES-0002 geometry
+nwg-5+,Norwegian,5+,nwg,1.38218262,2.73803796,4.14654787,climbing,nwg,0.06076579,RES-0002 geometry
+nwg-6-,Norwegian,6-,nwg,4.14654787,5.52873049,6.58182202,climbing,nwg,0.00395532,RES-0002 geometry
+nwg-6,Norwegian,6,nwg,6.58182202,7.02763076,7.44535707,climbing,nwg,0.00088624,RES-0002 geometry
+nwg-6+,Norwegian,6+,nwg,7.44535707,7.87185913,8.31942303,climbing,nwg,0.00038118,RES-0002 geometry
+nwg-7-,Norwegian,7-,nwg,8.31942303,8.76698693,9.21455082,climbing,nwg,0.00015577,RES-0002 geometry
+nwg-7,Norwegian,7,nwg,9.21455082,9.66211472,10.09914770,climbing,nwg,0.00006365,RES-0002 geometry
+nwg-7+,Norwegian,7+,nwg,10.09914770,10.51687401,10.95215184,climbing,nwg,0.00002707,RES-0002 geometry
+nwg-8-,Norwegian,8-,nwg,10.95215184,11.39971573,11.87968245,climbing,nwg,0.00001120,RES-0002 geometry
+nwg-8,Norwegian,8,nwg,11.87968245,12.53178912,13.18389580,climbing,nwg,0.00000361,RES-0002 geometry
+nwg-8+,Norwegian,8+,nwg,13.18389580,13.79111107,14.43140421,climbing,nwg,0.00000102,RES-0002 geometry
+nwg-9-,Norwegian,9-,nwg,14.43140421,15.05515842,15.72616674,climbing,nwg,0.00000029,RES-0002 geometry
+nwg-9,Norwegian,9,nwg,15.72616674,16.33101931,16.95477352,climbing,nwg,0.00000008,RES-0002 geometry
+nwg-9+,Norwegian,9+,nwg,16.95477352,17.48131928,17.95521046,climbing,nwg,0.00000003,RES-0002 geometry
+nwg-10-,Norwegian,10-,nwg,17.95521046,18.37995738,18.79768368,climbing,nwg,0.00000001,RES-0002 geometry
+nwg-10,Norwegian,10,nwg,18.79768368,19.27157487,19.74546605,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-10+,Norwegian,10+,nwg,19.74546605,20.21935724,20.69324842,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-11-,Norwegian,11-,nwg,20.69324842,21.13203656,21.54976286,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-11,Norwegian,11,nwg,21.54976286,22.00961283,22.48350401,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-11+,Norwegian,11+,nwg,22.48350401,22.69412232,22.90474062,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-12-,Norwegian,12-,nwg,22.90474062,23.08903164,23.27332265,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-12,Norwegian,12,nwg,23.27332265,23.48394096,23.69455926,climbing,nwg,0.00000000,RES-0002 geometry
+nwg-12+,Norwegian,12+,nwg,23.69455926,23.87885028,24.06314130,climbing,nwg,0.00000000,RES-0002 geometry
+pol-I-,Polish,I-,pol,-16.58619148,-16.03331843,-15.40672898,climbing,pol,0.99999989,RES-0002 geometry
+pol-I,Polish,I,pol,-15.40672898,-14.80471166,-14.22726647,climbing,pol,0.99999963,RES-0002 geometry
+pol-I+,Polish,I+,pol,-14.22726647,-13.57610488,-13.02323183,climbing,pol,0.99999873,RES-0002 geometry
+pol-II-,Polish,II-,pol,-13.02323183,-12.38435631,-11.79462506,climbing,pol,0.99999582,RES-0002 geometry
+pol-II,Polish,II,pol,-11.79462506,-11.20489380,-10.56601828,climbing,pol,0.99998639,RES-0002 geometry
+pol-II+,Polish,II+,pol,-10.56601828,-9.95171489,-9.33741150,climbing,pol,0.99995236,RES-0002 geometry
+pol-III-,Polish,III-,pol,-9.33741150,-8.69853598,-8.10880473,climbing,pol,0.99983320,RES-0002 geometry
+pol-III,Polish,III,pol,-8.10880473,-7.51907347,-6.88019795,climbing,pol,0.99945766,RES-0002 geometry
+pol-III+,Polish,III+,pol,-6.88019795,-6.32732490,-5.67616331,climbing,pol,0.99821638,RES-0002 geometry
+pol-IV-,Polish,IV-,pol,-5.67616331,-5.09871812,-4.49670080,climbing,pol,0.99393247,RES-0002 geometry
+pol-IV,Polish,IV,pol,-4.49670080,-3.87011135,-3.31723830,climbing,pol,0.97957004,RES-0002 geometry
+pol-IV+,Polish,IV+,pol,-3.31723830,-2.52741965,-1.65861915,climbing,pol,0.92604182,RES-0002 geometry
+pol-V-,Polish,V-,pol,-1.65861915,-0.92145508,-0.15796373,climbing,pol,0.71533850,RES-0002 geometry
+pol-V,Polish,V,pol,-0.15796373,0.69109131,1.47432813,climbing,pol,0.33379035,RES-0002 geometry
+pol-V+,Polish,V+,pol,1.47432813,2.25756495,3.10661999,climbing,pol,0.09469892,RES-0002 geometry
+pol-VI-,Polish,VI-,pol,3.10661999,3.87011135,4.60727541,climbing,pol,0.02042996,RES-0002 geometry
+pol-VI,Polish,VI,pol,4.60727541,5.47607592,6.26589456,climbing,pol,0.00416828,RES-0002 geometry
+pol-VI+,Polish,VI+,pol,6.26589456,6.63447659,7.00305863,climbing,pol,0.00131254,RES-0002 geometry
+pol-VI.1,Polish,VI.1,pol,7.00305863,7.37164066,7.74022269,climbing,pol,0.00062844,RES-0002 geometry
+pol-VI.1+,Polish,VI.1+,pol,7.74022269,8.10880473,8.47738676,climbing,pol,0.00030079,RES-0002 geometry
+pol-VI.2,Polish,VI.2,pol,8.47738676,8.84596879,9.21455082,climbing,pol,0.00014394,RES-0002 geometry
+pol-VI.2+,Polish,VI.2+,pol,9.21455082,9.58313286,9.95171489,climbing,pol,0.00006888,RES-0002 geometry
+pol-VI.3,Polish,VI.3,pol,9.95171489,10.32029692,10.68887896,climbing,pol,0.00003296,RES-0002 geometry
+pol-VI.3+,Polish,VI.3+,pol,10.68887896,11.05746099,11.42604302,climbing,pol,0.00001577,RES-0002 geometry
+pol-VI.4,Polish,VI.4,pol,11.42604302,11.90803491,12.40892844,climbing,pol,0.00000674,RES-0002 geometry
+pol-VI.4+,Polish,VI.4+,pol,12.40892844,12.90037115,13.35401058,climbing,pol,0.00000250,RES-0002 geometry
+pol-VI.5,Polish,VI.5,pol,13.35401058,13.85254141,14.37469929,climbing,pol,0.00000096,RES-0002 geometry
+pol-VI.5+,Polish,VI.5+,pol,14.37469929,14.85669118,15.35758471,climbing,pol,0.00000035,RES-0002 geometry
+pol-VI.6,Polish,VI.6,pol,15.35758471,15.84902742,16.30266684,climbing,pol,0.00000013,RES-0002 geometry
+pol-VI.6+,Polish,VI.6+,pol,16.30266684,16.80119767,17.32335555,climbing,pol,0.00000005,RES-0002 geometry
+pol-VI.7,Polish,VI.7,pol,17.32335555,17.77091945,18.20795243,climbing,pol,0.00000002,RES-0002 geometry
+pol-VI.7+,Polish,VI.7+,pol,18.20795243,18.60110660,19.00830199,climbing,pol,0.00000001,RES-0002 geometry
+pol-VI.8,Polish,VI.8,pol,19.00830199,19.45586588,19.90342978,climbing,pol,0.00000000,RES-0002 geometry
+pol-VI.8+,Polish,VI.8+,pol,19.90342978,20.35099368,20.79855758,climbing,pol,0.00000000,RES-0002 geometry
+pol-VI.9,Polish,VI.9,pol,20.79855758,21.20575296,21.59890713,climbing,pol,0.00000000,RES-0002 geometry
+pol-VI.9+,Polish,VI.9+,pol,21.59890713,22.03594012,22.48350401,climbing,pol,0.00000000,RES-0002 geometry
+brz-I,Brazil Technical,I,brz,-16.58619148,-15.25929617,-13.93240085,climbing,brz,0.99999976,RES-0002 geometry
+brz-Isup,Brazil Technical,Isup,brz,-13.93240085,-12.60550553,-11.27861021,climbing,brz,0.99999665,RES-0002 geometry
+brz-II,Brazil Technical,II,brz,-11.27861021,-9.95171489,-8.62481957,climbing,brz,0.99995236,RES-0002 geometry
+brz-IIsup,Brazil Technical,IIsup,brz,-8.62481957,-7.29792425,-5.97102893,climbing,brz,0.99932352,RES-0002 geometry
+brz-III,Brazil Technical,III,brz,-5.97102893,-4.64413362,-3.31723830,climbing,brz,0.99047376,RES-0002 geometry
+brz-IIIsup,Brazil Technical,IIIsup,brz,-3.31723830,-2.10618305,-0.92145508,climbing,brz,0.89150269,RES-0002 geometry
+brz-IV,Brazil Technical,IV,brz,-0.92145508,0.31592746,1.47432813,climbing,brz,0.42166858,RES-0002 geometry
+brz-IVsup,Brazil Technical,IVsup,brz,1.47432813,2.63272881,3.87011135,climbing,brz,0.06706152,RES-0002 geometry
+brz-V,Brazil Technical,V,brz,3.87011135,5.05483931,6.26589456,climbing,brz,0.00633797,RES-0002 geometry
+brz-Vsup,Brazil Technical,Vsup,brz,6.26589456,6.63447659,7.00305863,climbing,brz,0.00131254,RES-0002 geometry
+brz-VI,Brazil Technical,VI,brz,7.00305863,7.37164066,7.74022269,climbing,brz,0.00062844,RES-0002 geometry
+brz-VIsup,Brazil Technical,VIsup,brz,7.74022269,8.10880473,8.47738676,climbing,brz,0.00030079,RES-0002 geometry
+brz-VIIa,Brazil Technical,VIIa,brz,8.47738676,8.84596879,9.21455082,climbing,brz,0.00014394,RES-0002 geometry
+brz-VIIb,Brazil Technical,VIIb,brz,9.21455082,9.60946015,10.00085916,climbing,brz,0.00006709,RES-0002 geometry
+brz-VIIc,Brazil Technical,VIIc,brz,10.00085916,10.34486906,10.68887896,climbing,brz,0.00003216,RES-0002 geometry
+brz-VIIIa,Brazil Technical,VIIIa,brz,10.68887896,11.05746099,11.42604302,climbing,brz,0.00001577,RES-0002 geometry
+brz-VIIIb,Brazil Technical,VIIIb,brz,11.42604302,11.79462506,12.16320709,climbing,brz,0.00000754,RES-0002 geometry
+brz-VIIIc,Brazil Technical,VIIIc,brz,12.16320709,12.53178912,12.90037115,climbing,brz,0.00000361,RES-0002 geometry
+brz-IXa,Brazil Technical,IXa,brz,12.90037115,13.26895319,13.63753522,climbing,brz,0.00000173,RES-0002 geometry
+brz-IXb,Brazil Technical,IXb,brz,13.63753522,14.00611725,14.37469929,climbing,brz,0.00000083,RES-0002 geometry
+brz-IXc,Brazil Technical,IXc,brz,14.37469929,14.74328132,15.11186335,climbing,brz,0.00000040,RES-0002 geometry
+brz-Xa,Brazil Technical,Xa,brz,15.11186335,15.48044539,15.84902742,climbing,brz,0.00000019,RES-0002 geometry
+brz-Xb,Brazil Technical,Xb,brz,15.84902742,16.21760945,16.58619148,climbing,brz,0.00000009,RES-0002 geometry
+brz-Xc,Brazil Technical,Xc,brz,16.58619148,16.95477352,17.32335555,climbing,brz,0.00000004,RES-0002 geometry
+brz-XIa,Brazil Technical,XIa,brz,17.32335555,17.69193758,18.06051962,climbing,brz,0.00000002,RES-0002 geometry
+brz-XIb,Brazil Technical,XIb,brz,18.06051962,18.42910165,18.79768368,climbing,brz,0.00000001,RES-0002 geometry
+brz-XIc,Brazil Technical,XIc,brz,18.79768368,19.16626572,19.53484775,climbing,brz,0.00000000,RES-0002 geometry
+brz-XIIa,Brazil Technical,XIIa,brz,19.53484775,19.90342978,20.27201181,climbing,brz,0.00000000,RES-0002 geometry
+brz-XIIb,Brazil Technical,XIIb,brz,20.27201181,20.66692114,21.05832015,climbing,brz,0.00000000,RES-0002 geometry
+brz-XIIc,Brazil Technical,XIIc,brz,21.05832015,21.40233005,21.74633995,climbing,brz,0.00000000,RES-0002 geometry
+swe-1-,Swedish,1-,swe,-16.58619148,-15.97188810,-15.25929617,climbing,swe,0.99999988,RES-0002 geometry
+swe-1,Swedish,1,swe,-15.25929617,-14.62042064,-13.93240085,climbing,swe,0.99999955,RES-0002 geometry
+swe-1+,Swedish,1+,swe,-13.93240085,-13.26895319,-12.60550553,climbing,swe,0.99999827,RES-0002 geometry
+swe-2-,Swedish,2-,swe,-12.60550553,-11.91748573,-11.27861021,climbing,swe,0.99999333,RES-0002 geometry
+swe-2,Swedish,2,swe,-11.27861021,-10.56601828,-9.95171489,climbing,swe,0.99997422,RES-0002 geometry
+swe-2+,Swedish,2+,swe,-9.95171489,-9.33741150,-8.62481957,climbing,swe,0.99991194,RES-0002 geometry
+swe-3-,Swedish,3-,swe,-8.62481957,-7.98594405,-7.29792425,climbing,swe,0.99965990,RES-0002 geometry
+swe-3,Swedish,3,swe,-7.29792425,-6.63447659,-5.97102893,climbing,swe,0.99868746,RES-0002 geometry
+swe-3+,Swedish,3+,swe,-5.97102893,-5.28300914,-4.64413362,climbing,swe,0.99494852,RES-0002 geometry
+swe-4-,Swedish,4-,swe,-4.64413362,-3.93154169,-3.31723830,climbing,swe,0.98076387,RES-0002 geometry
+swe-4,Swedish,4,swe,-3.31723830,-2.47476508,-1.56647364,climbing,swe,0.92235371,RES-0002 geometry
+swe-4+,Swedish,4+,swe,-1.56647364,-0.73716407,0.15796373,climbing,swe,0.67637540,RES-0002 geometry
+swe-5-,Swedish,5-,swe,0.15796373,0.96752784,1.75076466,climbing,swe,0.27537353,RES-0002 geometry
+swe-5,Swedish,5,swe,1.75076466,2.58007423,3.50152931,climbing,swe,0.07043187,RES-0002 geometry
+swe-5+,Swedish,5+,swe,3.50152931,4.19262063,4.89687558,climbing,swe,0.01488183,RES-0002 geometry
+swe-6-,Swedish,6-,swe,4.89687558,5.62087600,6.26589456,climbing,swe,0.00360840,RES-0002 geometry
+swe-6,Swedish,6,swe,6.26589456,6.73978575,7.19963571,climbing,swe,0.00118150,RES-0002 geometry
+swe-6+,Swedish,6+,swe,7.19963571,7.64193415,8.10880473,climbing,swe,0.00047967,RES-0002 geometry
+swe-7-,Swedish,7-,swe,8.10880473,8.58269591,9.05658710,climbing,swe,0.00018728,RES-0002 geometry
+swe-7,Swedish,7,swe,9.05658710,9.53047828,10.00085916,climbing,swe,0.00007260,RES-0002 geometry
+swe-7+,Swedish,7+,swe,10.00085916,10.44315760,10.89949726,climbing,swe,0.00002915,RES-0002 geometry
+swe-8-,Swedish,8-,swe,10.89949726,11.39971573,11.93638738,climbing,swe,0.00001120,RES-0002 geometry
+swe-8,Swedish,8,swe,11.93638738,12.50107395,13.07048594,climbing,swe,0.00000372,RES-0002 geometry
+swe-8+,Swedish,8+,swe,13.07048594,13.60918276,14.19040827,climbing,swe,0.00000123,RES-0002 geometry
+swe-9-,Swedish,9-,swe,14.19040827,14.74328132,15.29615437,climbing,swe,0.00000040,RES-0002 geometry
+swe-9,Swedish,9,swe,15.29615437,15.87737988,16.41607670,climbing,swe,0.00000013,RES-0002 geometry
+swe-9+,Swedish,9+,swe,16.41607670,16.98548869,17.53397386,climbing,swe,0.00000004,RES-0002 geometry
+swe-10-,Swedish,10-,swe,17.53397386,18.03419233,18.50281806,climbing,swe,0.00000001,RES-0002 geometry
+swe-10,Swedish,10,swe,18.50281806,19.00830199,19.53484775,climbing,swe,0.00000001,RES-0002 geometry
+swe-10+,Swedish,10+,swe,19.53484775,20.03506622,20.53528470,climbing,swe,0.00000000,RES-0002 geometry
+swe-11-,Swedish,11-,swe,20.53528470,21.03374802,21.50061859,climbing,swe,0.00000000,RES-0002 geometry
+swe-11,Swedish,11,swe,21.50061859,21.98328554,22.48350401,climbing,swe,0.00000000,RES-0002 geometry
+swe-11+,Swedish,11+,swe,22.48350401,22.69412232,22.90474062,climbing,swe,0.00000000,RES-0002 geometry
+swe-12-,Swedish,12-,swe,22.90474062,23.08903164,23.27332265,climbing,swe,0.00000000,RES-0002 geometry
+swe-12,Swedish,12,swe,23.27332265,23.48394096,23.69455926,climbing,swe,0.00000000,RES-0002 geometry
+swe-12+,Swedish,12+,swe,23.69455926,23.87885028,24.06314130,climbing,swe,0.00000000,RES-0002 geometry
+rus-1A,Russian,1A,rus,-16.58619148,-15.48044539,-14.37469929,climbing,rus,0.99999981,RES-0002 geometry
+rus-1B,Russian,1B,rus,-14.37469929,-13.26895319,-12.16320709,climbing,rus,0.99999827,RES-0002 geometry
+rus-2A,Russian,2A,rus,-12.16320709,-11.05746099,-9.95171489,climbing,rus,0.99998423,RES-0002 geometry
+rus-2B,Russian,2B,rus,-9.95171489,-8.84596879,-7.74022269,climbing,rus,0.99985606,RES-0002 geometry
+rus-3A,Russian,3A,rus,-7.74022269,-6.63447659,-5.52873049,climbing,rus,0.99868746,RES-0002 geometry
+rus-3B,Russian,3B,rus,-5.52873049,-4.42298440,-3.31723830,climbing,rus,0.98814388,RES-0002 geometry
+rus-4A,Russian,4A,rus,-3.31723830,-0.92145508,1.47432813,climbing,rus,0.71533850,RES-0002 geometry
+rus-4B,Russian,4B,rus,1.47432813,3.87011135,6.26589456,climbing,rus,0.02042996,RES-0002 geometry
+rus-5A,Russian,5A,rus,6.26589456,7.54364561,8.84596879,climbing,rus,0.00052918,RES-0002 geometry
+rus-5B,Russian,5B,rus,8.84596879,10.14829197,11.42604302,climbing,rus,0.00003914,RES-0002 geometry
+rus-6A,Russian,6A,rus,11.42604302,12.90037115,14.37469929,climbing,rus,0.00000250,RES-0002 geometry
+rus-6B,Russian,6B,rus,14.37469929,15.84902742,17.32335555,climbing,rus,0.00000013,RES-0002 geometry
+rus-7A,Russian,7A,rus,17.32335555,18.60110660,19.90342978,climbing,rus,0.00000001,RES-0002 geometry
+rus-7B,Russian,7B,rus,19.90342978,21.20575296,22.48350401,climbing,rus,0.00000000,RES-0002 geometry

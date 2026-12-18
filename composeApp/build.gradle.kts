@@ -82,3 +82,11 @@ composeCompiler {
     metricsDestination = layout.buildDirectory.dir("compose-metrics")
     reportsDestination = layout.buildDirectory.dir("compose-reports")
 }
+
+// AGP's KMP library plugin does not assign Compose's generated assets directory.
+tasks.matching { it.name == "copyAndroidMainComposeResourcesToAndroidAssets" }.configureEach {
+    val output = layout.buildDirectory.dir("generated/composeResources/androidMain/assets")
+    val outputDirectory = javaClass.getMethod("getOutputDirectory").invoke(this)
+    outputDirectory.javaClass.getMethod("set", Any::class.java).invoke(outputDirectory, output.get())
+    outputs.dir(output)
+}

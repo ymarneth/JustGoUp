@@ -8,6 +8,7 @@ import kotlinx.coroutines.test.setMain
 import kotlinx.datetime.LocalDateTime
 import org.clc.justgoup.climbingSession.RecentClimbingSession
 import org.clc.justgoup.testsupport.FakeClimbingSessionRepository
+import org.clc.justgoup.testsupport.testSessionStorage
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
@@ -32,14 +33,14 @@ class AddSessionViewModelTest {
             recentSessions = listOf(session("s1", "Gym A"), session("s2", "Gym B"))
         )
 
-        val viewModel = AddSessionViewModel(repository)
+        val viewModel = AddSessionViewModel(repository, testSessionStorage(repository))
 
         assertEquals(listOf("Gym A", "Gym B"), viewModel.recentLocations.value)
     }
 
     @Test
     fun `recent locations is empty when the repository has no sessions`() {
-        val viewModel = AddSessionViewModel(FakeClimbingSessionRepository())
+        val viewModel = AddSessionViewModel(FakeClimbingSessionRepository(), testSessionStorage())
 
         assertEquals(emptyList(), viewModel.recentLocations.value)
     }
@@ -54,7 +55,7 @@ class AddSessionViewModelTest {
             )
         )
 
-        val viewModel = AddSessionViewModel(repository)
+        val viewModel = AddSessionViewModel(repository, testSessionStorage(repository))
 
         assertEquals(listOf("Gym A", "Gym B"), viewModel.recentLocations.value)
     }
@@ -65,7 +66,7 @@ class AddSessionViewModelTest {
             recentSessions = (1..7).map { session("s$it", "Gym $it") }
         )
 
-        val viewModel = AddSessionViewModel(repository)
+        val viewModel = AddSessionViewModel(repository, testSessionStorage(repository))
 
         assertEquals(listOf("Gym 1", "Gym 2", "Gym 3", "Gym 4", "Gym 5"), viewModel.recentLocations.value)
     }

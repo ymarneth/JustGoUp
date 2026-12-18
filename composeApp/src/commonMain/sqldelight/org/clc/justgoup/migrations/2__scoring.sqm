@@ -1,0 +1,15 @@
+CREATE TABLE scoring_state (
+  id                INTEGER NOT NULL,
+  theta             REAL    NOT NULL,
+  totalPoints       REAL    NOT NULL,
+  completedSessions INTEGER NOT NULL,
+  scoringVersion    TEXT    NOT NULL,
+  configFingerprint TEXT,
+  CONSTRAINT pk_scoring_state PRIMARY KEY(id)
+);
+
+CREATE TABLE boulder_points (
+  boulderId TEXT NOT NULL,
+  points    REAL NOT NULL,
+  CONSTRAINT pk_boulder_points PRIMARY KEY(boulderId)
+);
