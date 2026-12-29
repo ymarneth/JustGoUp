@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 /** Immutable reference-grade table shared by scoring models. */
 class GradeCatalog private constructor(val grades: Map<String, Grade>) {

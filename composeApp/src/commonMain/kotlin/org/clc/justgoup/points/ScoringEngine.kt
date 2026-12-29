@@ -1,6 +1,6 @@
 package org.clc.justgoup.points
 
-import com.justgoup.scoring.ProgressionState
+import org.clc.justgoup.scoring.ProgressionState
 import org.clc.justgoup.climbingSession.ClimbingSession
 
 data class BoulderPoints(
@@ -31,7 +31,7 @@ data class ProgressionResult(
 /** Replay sessions oldest-first and cache the result. */
 class ScoringEngine(
     private val store: ScoringStateStore,
-    private val catalogLoader: suspend () -> com.justgoup.scoring.GradeCatalog = ::loadGradeCatalog,
+    private val catalogLoader: suspend () -> org.clc.justgoup.scoring.GradeCatalog = ::loadGradeCatalog,
 ) {
     // Load the catalog once.
     private var cachedAdapter: ScoringAdapter? = null

@@ -1,6 +1,6 @@
 package org.clc.justgoup.points
 
-import com.justgoup.scoring.GradeCatalog
+import org.clc.justgoup.scoring.GradeCatalog
 import justgoup.composeapp.generated.resources.Res
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 

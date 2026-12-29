@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 /** Awarded rewards for one scored boulder. Original grade and attempt data stay intact. */
 data class BoulderReward(

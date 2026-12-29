@@ -1,7 +1,7 @@
 package org.clc.justgoup.testsupport
 
-import com.justgoup.scoring.Grade
-import com.justgoup.scoring.GradeCatalog
+import org.clc.justgoup.scoring.Grade
+import org.clc.justgoup.scoring.GradeCatalog
 import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.points.ScoringEngine

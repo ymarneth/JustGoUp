@@ -1,9 +1,9 @@
 package org.clc.justgoup.points
 
-import com.justgoup.scoring.AttemptInput
-import com.justgoup.scoring.GradeCatalog
-import com.justgoup.scoring.ProgressionModel
-import com.justgoup.scoring.ProgressionState
+import org.clc.justgoup.scoring.AttemptInput
+import org.clc.justgoup.scoring.GradeCatalog
+import org.clc.justgoup.scoring.ProgressionModel
+import org.clc.justgoup.scoring.ProgressionState
 import org.clc.justgoup.boulder.Boulder
 import org.clc.justgoup.boulder.FrenchGrade
 import org.clc.justgoup.boulder.Grade
@@ -24,7 +24,7 @@ class ScoringAdapter(
     fun successProbability(theta: Double, grade: Grade): Double? {
         val key = gradeLookupKey(grade) ?: return null
         val beta = referenceGrades[key]?.betaMid ?: return null
-        return com.justgoup.scoring.RaschModel().successProbability(theta, beta)
+        return org.clc.justgoup.scoring.RaschModel().successProbability(theta, beta)
     }
 
     /** Create a model, optionally restored from [savedState]. */
@@ -44,9 +44,9 @@ class ScoringAdapter(
         val pointsByBoulder = resolved.map { it.first }
             .zip(result.climbs.map {
                 BoulderPoints(
-                    base = it.points.awarded(com.justgoup.scoring.RewardType.BASE),
-                    surprise = it.points.awarded(com.justgoup.scoring.RewardType.SURPRISE),
-                    grit = it.points.awarded(com.justgoup.scoring.RewardType.GRIT),
+                    base = it.points.awarded(org.clc.justgoup.scoring.RewardType.BASE),
+                    surprise = it.points.awarded(org.clc.justgoup.scoring.RewardType.SURPRISE),
+                    grit = it.points.awarded(org.clc.justgoup.scoring.RewardType.GRIT),
                 )
             })
             .toMap()

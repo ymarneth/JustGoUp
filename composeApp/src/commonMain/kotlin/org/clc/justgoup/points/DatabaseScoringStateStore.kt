@@ -1,6 +1,6 @@
 package org.clc.justgoup.points
 
-import com.justgoup.scoring.ProgressionState
+import org.clc.justgoup.scoring.ProgressionState
 import org.clc.justgoup.cache.Database
 
 /** SQLDelight-backed [ScoringStateStore]. The state is a single row (id = 1). */

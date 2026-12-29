@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.addressOf

@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 /**
  * Minimal persisted scoring state for one climber, captured only between sessions.

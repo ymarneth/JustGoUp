@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 // Each input is one independent, finalized boulder sequence. No boulder IDs or project history.
 // An explicit flash on a repeat is valid for imported logbooks: flash describes this send,

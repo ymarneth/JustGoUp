@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 /**
  * Internal grade lookup rules used by progression: bounds, system aliases, and repeat difficulty.

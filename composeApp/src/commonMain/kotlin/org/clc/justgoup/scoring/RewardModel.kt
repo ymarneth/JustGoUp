@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 import kotlin.math.ln
 import kotlin.math.ln1p

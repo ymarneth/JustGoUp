@@ -1,4 +1,4 @@
-package com.justgoup.scoring
+package org.clc.justgoup.scoring
 
 import java.security.MessageDigest
 import java.nio.charset.StandardCharsets
