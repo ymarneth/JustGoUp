@@ -77,6 +77,16 @@ jobs:
           chmod +x ../gradlew
           ../gradlew assembleRelease
 
+      - name: Verify bundled resources
+        run: |
+          cd ${{ inputs.project-dir }}/build/outputs/apk/release
+          for f in androidApp-release*.apk; do
+            if ! unzip -l "$f" 'assets/composeResources/*/files/grade_lookup.csv'; then
+              echo "::error::grade_lookup.csv is missing from $f"
+              exit 1
+            fi
+          done
+
       - name: Rename APK with version
         run: |
           cd ${{ inputs.project-dir }}/build/outputs/apk/release
