@@ -91,7 +91,7 @@ fun BoulderCard(
         if (points?.hasBreakdown == true) {
             Spacer(Modifier.height(BoulderTheme.spacing.small.dp))
             Text(
-                text = "Base ${formatPoints(points.base)} • Surprise ${formatPoints(points.surprise)} • Grit ${formatPoints(points.grit)}",
+                text = "Base ${formatPoints(points.base)} | Surprise ${formatPoints(points.surprise)} | Grit ${formatPoints(points.grit)}",
                 style = BoulderTheme.typography.label,
                 color = BoulderTheme.colors.textSecondary
             )
