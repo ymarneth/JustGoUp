@@ -5,23 +5,19 @@ import kotlinx.cinterop.addressOf
 import kotlinx.cinterop.usePinned
 import platform.CoreCrypto.CC_SHA256
 import platform.CoreCrypto.CC_SHA256_DIGEST_LENGTH
-import platform.Foundation.NSData
-import platform.Foundation.NSString
-import platform.Foundation.NSUTF8StringEncoding
-import platform.Foundation.create
-import platform.Foundation.dataUsingEncoding
 
 @OptIn(ExperimentalForeignApi::class)
-internal actual fun sha256Hex(input: String): String {
-    val data: NSData = NSString.create(string = input).dataUsingEncoding(NSUTF8StringEncoding)!!
+internal actual fun sha256(bytes: ByteArray): ByteArray {
     val digest = UByteArray(CC_SHA256_DIGEST_LENGTH)
-    val inputBytes = data.bytes ?: error("Empty SHA-256 input buffer")
-    digest.usePinned { pinned ->
-        CC_SHA256(inputBytes, data.length.toUInt(), pinned.addressOf(0))
+    digest.usePinned { output ->
+        if (bytes.isEmpty()) {
+            // An empty array has no first element to take the address of.
+            CC_SHA256(null, 0u, output.addressOf(0))
+        } else {
+            bytes.usePinned { input ->
+                CC_SHA256(input.addressOf(0), bytes.size.toUInt(), output.addressOf(0))
+            }
+        }
     }
-    val hex = "0123456789abcdef"
-    return "sha256:" + digest.joinToString("") { byte ->
-        val n = byte.toInt()
-        "${hex[n shr 4]}${hex[n and 15]}"
-    }
+    return digest.toByteArray()
 }
