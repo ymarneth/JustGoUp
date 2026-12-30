@@ -6,6 +6,7 @@ import kotlinx.datetime.toLocalDateTime
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.export.BACKUP_FORMAT_VERSION
 import org.clc.justgoup.export.BackupPayload
@@ -15,8 +16,12 @@ import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
 
 class SettingsViewModel(
-    private val repository: ClimbingSessionRepository
+    private val repository: ClimbingSessionRepository,
+    private val storage: BoulderSessionStorage
 ) : ViewModel() {
+
+    /** Recalculate points from all sessions. */
+    suspend fun recalculatePoints(): Double = storage.invalidate().totalPoints
 
     @OptIn(ExperimentalTime::class)
     suspend fun exportToJson(): String {
@@ -34,6 +39,8 @@ class SettingsViewModel(
             "This backup was created with a newer version of JustGoUp and can't be read by this version of the app."
         }
 
-        repository.restoreSessions(payload.sessions.map { it.toDomain() })
+        storage.invalidateAfter {
+            repository.restoreSessions(payload.sessions.map { it.toDomain() })
+        }
     }
 }

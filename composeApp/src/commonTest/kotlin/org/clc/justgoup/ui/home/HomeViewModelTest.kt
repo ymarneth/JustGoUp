@@ -8,6 +8,7 @@ import kotlinx.coroutines.test.setMain
 import kotlinx.datetime.LocalDateTime
 import org.clc.justgoup.climbingSession.RecentClimbingSession
 import org.clc.justgoup.testsupport.FakeClimbingSessionRepository
+import org.clc.justgoup.testsupport.testSessionStorage
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
@@ -33,7 +34,7 @@ class HomeViewModelTest {
     @Test
     fun `initial load fetches only the first page`() {
         val repository = FakeClimbingSessionRepository(sampleSessions(count = 25))
-        val viewModel = HomeViewModel(repository)
+        val viewModel = HomeViewModel(repository, testSessionStorage(repository))
 
         assertEquals(PAGE_SIZE, viewModel.recentSessions.value.size)
         assertEquals(listOf(0 to PAGE_SIZE), repository.findRecentSessionsCalls)
@@ -42,7 +43,7 @@ class HomeViewModelTest {
     @Test
     fun `loadMore appends the next page`() {
         val repository = FakeClimbingSessionRepository(sampleSessions(count = 25))
-        val viewModel = HomeViewModel(repository)
+        val viewModel = HomeViewModel(repository, testSessionStorage(repository))
 
         viewModel.loadMore()
 
@@ -53,7 +54,7 @@ class HomeViewModelTest {
     @Test
     fun `loadMore stops fetching once a page comes back shorter than the page size`() {
         val repository = FakeClimbingSessionRepository(sampleSessions(count = 25))
-        val viewModel = HomeViewModel(repository)
+        val viewModel = HomeViewModel(repository, testSessionStorage(repository))
 
         viewModel.loadMore() // fetches the remaining 5, reaches the end
         viewModel.loadMore() // should be a no-op now
@@ -66,7 +67,7 @@ class HomeViewModelTest {
     @Test
     fun `deleteSession removes the session from the list immediately`() {
         val repository = FakeClimbingSessionRepository(sampleSessions(count = 25))
-        val viewModel = HomeViewModel(repository)
+        val viewModel = HomeViewModel(repository, testSessionStorage(repository))
         val toDelete = viewModel.recentSessions.value.first()
 
         viewModel.deleteSession(toDelete.id)
@@ -78,7 +79,7 @@ class HomeViewModelTest {
     @Test
     fun `loadMore after a delete does not skip or repeat sessions`() {
         val repository = FakeClimbingSessionRepository(sampleSessions(count = 25))
-        val viewModel = HomeViewModel(repository)
+        val viewModel = HomeViewModel(repository, testSessionStorage(repository))
         val toDelete = viewModel.recentSessions.value[5]
 
         viewModel.deleteSession(toDelete.id)

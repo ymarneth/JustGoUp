@@ -29,6 +29,7 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import kotlinx.datetime.Month
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.RecentClimbingSession
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.koin.compose.koinInject
@@ -107,7 +108,8 @@ fun Home(
     onOpenSession: (String) -> Unit
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
-    val viewModel = remember { HomeViewModel(repository) }
+    val storage = koinInject<BoulderSessionStorage>()
+    val viewModel = remember { HomeViewModel(repository, storage) }
 
     val recentSessions by viewModel.recentSessions.collectAsState(initial = emptyList())
     val isLoadingMore by viewModel.isLoadingMore.collectAsState(initial = false)

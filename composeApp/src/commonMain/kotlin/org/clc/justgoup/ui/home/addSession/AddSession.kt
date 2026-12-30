@@ -18,6 +18,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.ui.theme.BoulderTheme
 import org.clc.justgoup.ui.theme.components.BoulderButton
@@ -30,7 +31,8 @@ fun AddSession(
     onOpenSession: (String) -> Unit
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
-    val viewModel = remember { AddSessionViewModel(repository) }
+    val storage = koinInject<BoulderSessionStorage>()
+    val viewModel = remember { AddSessionViewModel(repository, storage) }
     val recentLocations by viewModel.recentLocations.collectAsState()
 
     var location by remember { mutableStateOf("") }

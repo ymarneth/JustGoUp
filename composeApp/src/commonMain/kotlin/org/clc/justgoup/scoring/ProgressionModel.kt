@@ -1,0 +1,157 @@
+package org.clc.justgoup.scoring
+
+/** Number of completed scorable sessions used to calibrate theta without awarding points. */
+private const val DEFAULT_CALIBRATION_SESSIONS = 3
+
+/** Fraction of a session's estimated ability change committed at finalization (100% by default). */
+private const val DEFAULT_SESSION_CONTRIBUTION = 1.0
+
+// One in-memory instance per climber. Only ProgressionModel wires the two pure calculation models.
+//
+// Threading: this class is not thread-safe. Confine each instance to a single thread
+// (or coroutine dispatcher) — the typical ViewModel usage already does this.
+class ProgressionModel(
+    catalog: GradeCatalog,
+    initialTheta: Double = 0.0,
+    k: Double = DEFAULT_ABILITY_LEARNING_RATE,
+    private val sessionContribution: Double = DEFAULT_SESSION_CONTRIBUTION,
+    // Opt in for externally recorded sessions containing multiple bouldering scales.
+    private val allowMixedSystems: Boolean = false,
+    // Nonstandard grades may be provided explicitly without modifying the source CSV.
+    additionalGrades: List<Grade> = emptyList(),
+    val calibrationSessions: Int = DEFAULT_CALIBRATION_SESSIONS,
+) {
+    private val gradeRules = GradeRules(catalog.grades, additionalGrades)
+    val grades: Map<String, Grade> = gradeRules.grades
+    internal val supplementaryGradeKeys: Set<String> = gradeRules.supplementaryGradeKeys
+    val thetaMin: Double = gradeRules.thetaMin
+    val thetaMax: Double = gradeRules.thetaMax
+
+    /** Includes the exact grade lookup, optional grades and behavior-affecting parameters. */
+    val configFingerprint: String = scoringFingerprint(
+        grades.values, initialTheta, k, sessionContribution, allowMixedSystems, calibrationSessions)
+    private val rasch = RaschModel(k)
+    private val rewards = RewardModel()
+    private var active: SessionResult? = null
+    var completedSessions: Int = 0
+        private set
+    var theta: Double = initialTheta
+        private set
+    var totalPoints: Double = 0.0
+        private set
+    val workingTheta: Double get() = active?.workingThetaAfter ?: theta
+    val activeSession: SessionResult? get() = active
+
+    init {
+        require(initialTheta.isFinite() && initialTheta in thetaMin..thetaMax) { "Initial theta outside dataset bounds" }
+        require(sessionContribution.isFinite() && sessionContribution > 0 && sessionContribution <= 1)
+        require(calibrationSessions >= 0) { "calibrationSessions must not be negative" }
+    }
+
+    /**
+     * Snapshot the finalized state for persistence by the caller (database, etc.).
+     * Calling this while a session is open would lose its partial trace on restart.
+     */
+    fun saveState(): ProgressionState {
+        check(active == null) { "Finish the current session before saving state" }
+        return ProgressionState(theta, totalPoints, completedSessions,
+            configFingerprint = configFingerprint)
+    }
+
+    /**
+     * Restore a saved session-boundary state into a fresh, unused model instance.
+     * No previous session IDs are restored: the caller prevents duplicate scoring.
+     * Returns the restored state so the caller can verify what was accepted.
+     */
+    fun loadState(state: ProgressionState): ProgressionState {
+        check(active == null) { "Finish the current session before loading state" }
+        check(completedSessions == 0 && totalPoints == 0.0) {
+            "Load state into a fresh model, before any sessions are processed"
+        }
+        if (state.scoringVersion != SCORING_VERSION || state.configFingerprint != configFingerprint) {
+            throw IncompatibleScoringStateException(
+                "Scoring configuration changed (saved version ${state.scoringVersion}, " +
+                    "expected $SCORING_VERSION). Recalculate state from completed session history."
+            )
+        }
+        if (state.theta !in thetaMin..thetaMax) {
+            throw IncompatibleScoringStateException(
+                "Saved theta is outside current grade bounds. Recalculate from completed session history."
+            )
+        }
+        theta = state.theta
+        totalPoints = state.totalPoints
+        completedSessions = state.completedSessions
+        return saveState()
+    }
+
+    fun logAttempt(sessionId: String, sequence: AttemptInput, endOfSession: Boolean = false): SessionResult =
+        process(sessionId, listOf(sequence), endOfSession)
+
+    // Also closes a nonempty active session when passed an empty list. New sessions must be nonempty.
+    fun logSession(sessionId: String, sequences: List<AttemptInput>): SessionResult =
+        process(sessionId, sequences, true)
+
+    private fun process(sessionId: String, sequences: List<AttemptInput>, finish: Boolean): SessionResult {
+        require(sessionId.isNotBlank() && sessionId == sessionId.trim()) { "Invalid sessionId" }
+        val session = active
+        require(session == null || session.sessionId == sessionId) { "Finish the active session first" }
+        val input = sequences.toList()
+        require(input.isNotEmpty() || (finish && session != null)) { "New session cannot be empty" }
+        val existing = session?.climbs.orEmpty()
+        val resolved = input.map(gradeRules::resolve)
+        val systems = (existing.map { it.grade.systemKey } + resolved.map { it.systemKey }).toSet()
+        require(allowMixedSystems || systems.size == 1) { "A session must use one grading system" }
+        val systemKey = if (systems.size == 1) systems.single() else "mixed"
+
+        val startingTheta = session?.thetaBefore ?: theta
+        var workingTheta = session?.workingThetaAfter ?: theta
+        val calibrating = completedSessions < calibrationSessions
+        // Compute the whole incoming batch before committing; rejected inputs leave state unchanged.
+        val newClimbs = input.zip(resolved).map { (attempt, grade) ->
+            val rating = rasch.process(workingTheta, grade.betaMid, attempt.attempts, attempt.sent,
+                attempt.repeat, gradeRules.boundsFor(grade),
+                predictionBeta = gradeRules.predictionBeta(grade, attempt.repeat))
+            val ledger = rewards.calculate(rating, awardPoints = !calibrating)
+            workingTheta = rating.thetaAfter
+            ClimbResult(attempt, grade, rating, ledger)
+        }
+        // Apply the session contribution once at finalization. Default: 100% for all sessions.
+        // Calibration still withholds points during the first three scorable sessions.
+        val contribution = if (calibrating) 1.0 else sessionContribution
+        val finalTheta = if (finish)
+            (startingTheta + contribution * (workingTheta - startingTheta)).coerceIn(thetaMin, thetaMax)
+        else theta
+        val result = SessionResult(sessionId, systemKey, finish, startingTheta, workingTheta, finalTheta,
+            (existing + newClimbs).snapshot(), calibration = calibrating)
+        val nextTotal = totalPoints + newClimbs.sumOf { it.points.total }
+        check(finalTheta.isFinite() && workingTheta.isFinite() && nextTotal.isFinite())
+        theta = finalTheta
+        totalPoints = nextTotal
+        active = if (finish) null else result
+        if (finish) completedSessions++
+        return result
+    }
+}
+
+/** Stable across grade-table row ordering and machine/platform locale. */
+private fun scoringFingerprint(
+    grades: Collection<Grade>, initialTheta: Double, k: Double,
+    contribution: Double, mixedSystems: Boolean, calibrationSessions: Int,
+): String {
+    val sb = StringBuilder()
+    fun field(value: String) {
+        // NUL separator matches the reference implementation: no field value can be
+        // confused with the separator, keeping the fingerprint collision-free and
+        // consistent across platforms.
+        sb.append(value).append('\u0000')
+    }
+    listOf(SCORING_VERSION, initialTheta.toString(), k.toString(), contribution.toString(),
+        mixedSystems.toString(), calibrationSessions.toString()).forEach(::field)
+    for (grade in grades.sortedBy { it.lookupKey }) {
+        listOf(grade.lookupKey, grade.system, grade.systemKey, grade.grade, grade.category,
+            grade.betaLower.toString(), grade.betaMid.toString(), grade.betaUpper.toString())
+            .forEach(::field)
+    }
+    return sha256Hex(sb.toString())
+}

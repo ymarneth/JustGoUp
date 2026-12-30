@@ -11,7 +11,7 @@ import org.clc.justgoup.climbingSession.UpdateBoulderCommand
 internal class FakeClimbingSessionRepository(
     recentSessions: List<RecentClimbingSession> = emptyList(),
     sessionsToExport: List<ClimbingSession> = emptyList(),
-    private val restoreResult: Int = 0
+    private val restoreResult: Int = 0,
 ) : ClimbingSessionRepository {
 
     private val recentSessionsBacking = recentSessions.toMutableList()
@@ -21,6 +21,12 @@ internal class FakeClimbingSessionRepository(
     val deletedIds = mutableListOf<String>()
     var restoredWith: List<ClimbingSession>? = null
         private set
+    var exportedSessions: List<ClimbingSession>
+        get() = sessionsBacking
+        set(value) {
+            sessionsBacking.clear()
+            sessionsBacking.addAll(value)
+        }
 
     override suspend fun findRecentSessions(offset: Int, limit: Int): List<RecentClimbingSession> {
         findRecentSessionsCalls.add(offset to limit)
@@ -49,7 +55,7 @@ internal class FakeClimbingSessionRepository(
         sessionsBacking[ownerIndex] = owner.copy(boulders = owner.boulders.filterNot { it.id == boulderId })
     }
 
-    override suspend fun exportAllSessions(): List<ClimbingSession> = sessionsBacking
+    override suspend fun exportAllSessions(): List<ClimbingSession> = sessionsBacking.toList()
 
     override suspend fun restoreSessions(sessions: List<ClimbingSession>): Int {
         restoredWith = sessions

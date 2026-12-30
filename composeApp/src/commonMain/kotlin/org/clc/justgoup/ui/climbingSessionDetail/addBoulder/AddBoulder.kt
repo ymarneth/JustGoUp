@@ -49,6 +49,7 @@ import org.clc.justgoup.boulder.VGrade
 import org.clc.justgoup.boulder.frenchGradeSequence
 import org.clc.justgoup.boulder.toColor
 import org.clc.justgoup.boulder.vGradeSequence
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.preferences.GradingSystemPreference
 import org.clc.justgoup.preferences.LastGradePreference
@@ -64,10 +65,11 @@ fun AddBoulder(
     onOpenSession: (String) -> Unit, sessionId: String
 ) {
     val repository = koinInject<ClimbingSessionRepository>()
+    val storage = koinInject<BoulderSessionStorage>()
     val gradingSystemPreference = koinInject<GradingSystemPreference>()
     val lastGradePreference = koinInject<LastGradePreference>()
     val viewModel = remember {
-        AddBoulderViewModel(repository, sessionId, gradingSystemPreference, lastGradePreference)
+        AddBoulderViewModel(repository, storage, sessionId, gradingSystemPreference, lastGradePreference)
     }
 
     val scrollState = rememberScrollState()

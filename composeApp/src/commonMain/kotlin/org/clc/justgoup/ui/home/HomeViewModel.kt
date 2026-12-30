@@ -5,11 +5,13 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
 import org.clc.justgoup.climbingSession.RecentClimbingSession
 
 class HomeViewModel(
-    private val climbingSessionRepository: ClimbingSessionRepository
+    private val climbingSessionRepository: ClimbingSessionRepository,
+    private val storage: BoulderSessionStorage
 ) : ViewModel() {
 
     private val _recentSessions = MutableStateFlow<List<RecentClimbingSession>>(emptyList())
@@ -46,7 +48,7 @@ class HomeViewModel(
     fun deleteSession(id: String) {
         _recentSessions.value = _recentSessions.value.filterNot { it.id == id }
         viewModelScope.launch {
-            climbingSessionRepository.deleteSession(id)
+            storage.invalidateAfter { climbingSessionRepository.deleteSession(id) }
         }
     }
 

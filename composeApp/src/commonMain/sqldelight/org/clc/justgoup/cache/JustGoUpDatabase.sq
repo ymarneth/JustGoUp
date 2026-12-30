@@ -24,6 +24,22 @@ CREATE TABLE boulder (
   FOREIGN KEY(sessionId) REFERENCES climbing_session(id) ON DELETE CASCADE
 );
 
+CREATE TABLE scoring_state (
+  id                INTEGER NOT NULL,
+  theta             REAL    NOT NULL,
+  totalPoints       REAL    NOT NULL,
+  completedSessions INTEGER NOT NULL,
+  scoringVersion    TEXT    NOT NULL,
+  configFingerprint TEXT,
+  CONSTRAINT pk_scoring_state PRIMARY KEY(id)
+);
+
+CREATE TABLE boulder_points (
+  boulderId TEXT NOT NULL,
+  points    REAL NOT NULL,
+  CONSTRAINT pk_boulder_points PRIMARY KEY(boulderId)
+);
+
 -- QUERIES
 findSessionsWithBoulders:
 SELECT
@@ -128,3 +144,30 @@ WHERE id = :id;
 deleteBoulderById:
 DELETE FROM boulder
 WHERE id = ?;
+
+-- SCORING
+
+getScoringState:
+SELECT id, theta, totalPoints, completedSessions, scoringVersion, configFingerprint
+FROM scoring_state
+WHERE id = 1;
+
+saveScoringState:
+INSERT OR REPLACE INTO scoring_state(
+  id, theta, totalPoints, completedSessions, scoringVersion, configFingerprint
+)
+VALUES (1, ?, ?, ?, ?, ?);
+
+clearScoringState:
+DELETE FROM scoring_state
+WHERE id = 1;
+
+getAllBoulderPoints:
+SELECT boulderId, points FROM boulder_points;
+
+saveBoulderPoints:
+INSERT OR REPLACE INTO boulder_points(boulderId, points)
+VALUES (?, ?);
+
+clearBoulderPoints:
+DELETE FROM boulder_points;

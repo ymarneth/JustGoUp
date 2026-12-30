@@ -5,40 +5,39 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
+import org.clc.justgoup.climbingSession.BoulderSessionStorage
 import org.clc.justgoup.climbingSession.ClimbingSession
 import org.clc.justgoup.climbingSession.ClimbingSessionRepository
-import org.clc.justgoup.climbingSession.SessionStats
-import org.clc.justgoup.climbingSession.computeSessionStats
+import org.clc.justgoup.points.ProgressionResult
 
 class SessionDetailViewModel(
-    private val climbingSessionRepository: ClimbingSessionRepository,
+    private val repository: ClimbingSessionRepository,
+    private val storage: BoulderSessionStorage,
     private val sessionId: String
 ) : ViewModel() {
     private val _session = MutableStateFlow<ClimbingSession?>(null)
     val session: StateFlow<ClimbingSession?> = _session
 
-    private val _sessionStats = MutableStateFlow<SessionStats?>(null)
-    val sessionStats: StateFlow<SessionStats?> = _sessionStats
+    private val _progression = MutableStateFlow(ProgressionResult.EMPTY)
+    val progression: StateFlow<ProgressionResult> = _progression
 
     init {
+        // Show this session immediately; shared history and points load separately.
         viewModelScope.launch {
-            refreshSession()
+            _session.value = repository.getSessionById(sessionId)
+            storage.start()
+            storage.sessions.collect { sessions ->
+                _session.value = sessions.firstOrNull { it.id == sessionId }
+            }
+        }
+        viewModelScope.launch {
+            storage.points.collect { _progression.value = it }
         }
     }
 
     fun deleteBoulder(id: String) {
         viewModelScope.launch {
-            climbingSessionRepository.deleteBoulderFromSession(id)
-            refreshSession()
+            storage.invalidateAfter { repository.deleteBoulderFromSession(id) }
         }
-    }
-
-    private suspend fun refreshSession() {
-        val current = climbingSessionRepository.getSessionById(sessionId) ?: return
-        _session.value = current
-
-        val otherSessionsAtSameGym = climbingSessionRepository.exportAllSessions()
-            .filter { it.id != current.id && it.location.trim() == current.location.trim() }
-        _sessionStats.value = computeSessionStats(current, otherSessionsAtSameGym)
     }
 }

@@ -17,4 +17,8 @@ All your data stays on your device. Sessions and boulders are stored in a local 
 
 ## License
 
+Copyright (C) 2026 Yvonne Marneth and Dominik Falkner
+
+The scoring engine (`org.clc.justgoup.scoring`) was developed by Dominik Falkner.
+
 Licensed under the GNU General Public License v3.0. See [LICENSE](./LICENSE) for details.

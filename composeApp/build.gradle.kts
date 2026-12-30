@@ -21,6 +21,11 @@ kotlin {
             jvmTarget.set(JvmTarget.JVM_25)
         }
 
+        // Packages Compose resources into the Android assets of all build types.
+        androidResources {
+            enable = true
+        }
+
         withHostTest {}
     }
 
