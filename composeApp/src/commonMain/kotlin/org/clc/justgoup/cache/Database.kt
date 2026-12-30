@@ -135,34 +135,43 @@ internal class Database(
     internal suspend fun updateSession(
         updatedSession: ClimbingSession
     ) = withContext(Dispatchers.IO) {
-        queries.updateSession(
-            location = updatedSession.location,
-            startTime = updatedSession.startTime,
-            notes = updatedSession.notes,
-            id = updatedSession.id
-        )
+        queries.transaction {
+            queries.updateSession(
+                location = updatedSession.location,
+                startTime = updatedSession.startTime,
+                notes = updatedSession.notes,
+                id = updatedSession.id
+            )
+            queries.clearScoringState()
+        }
     }
 
     internal suspend fun deleteSession(sessionId: String) = withContext(Dispatchers.IO) {
-        queries.deleteSessionById(sessionId)
+        queries.transaction {
+            queries.deleteSessionById(sessionId)
+            queries.clearScoringState()
+        }
     }
 
     @OptIn(ExperimentalTime::class)
     internal suspend fun insertBoulder(sessionId: String, boulder: Boulder) = withContext(Dispatchers.IO) {
         val (type, value) = GradeAdapter.encode(boulder.grade)
-        queries.insertBoulder(
-            id = boulder.id,
-            sessionId = sessionId,
-            gradeType = type,
-            gradeValue = value,
-            attempts = boulder.attempts.toLong(),
-            sent = if (boulder.sent) 1L else 0L,
-            flash = if (boulder.flash) 1L else 0L,
-            repeated = if (boulder.repeated) 1L else 0L,
-            color = boulder.color?.name,
-            notes = boulder.notes,
-            createdAt = boulder.createdAt
-        )
+        queries.transaction {
+            queries.insertBoulder(
+                id = boulder.id,
+                sessionId = sessionId,
+                gradeType = type,
+                gradeValue = value,
+                attempts = boulder.attempts.toLong(),
+                sent = if (boulder.sent) 1L else 0L,
+                flash = if (boulder.flash) 1L else 0L,
+                repeated = if (boulder.repeated) 1L else 0L,
+                color = boulder.color?.name,
+                notes = boulder.notes,
+                createdAt = boulder.createdAt
+            )
+            queries.clearScoringState()
+        }
     }
 
     internal suspend fun findBoulderById(boulderId: String): Boulder? =
@@ -188,21 +197,27 @@ internal class Database(
         boulder: Boulder
     ) = withContext(Dispatchers.IO) {
         val (type, value) = GradeAdapter.encode(boulder.grade)
-        queries.updateBoulder(
-            id = boulder.id,
-            gradeType = type,
-            gradeValue = value,
-            attempts = boulder.attempts.toLong(),
-            sent = if (boulder.sent) 1L else 0L,
-            flash = if (boulder.flash) 1L else 0L,
-            repeated = if (boulder.repeated) 1L else 0L,
-            color = boulder.color?.name,
-            notes = boulder.notes
-        )
+        queries.transaction {
+            queries.updateBoulder(
+                id = boulder.id,
+                gradeType = type,
+                gradeValue = value,
+                attempts = boulder.attempts.toLong(),
+                sent = if (boulder.sent) 1L else 0L,
+                flash = if (boulder.flash) 1L else 0L,
+                repeated = if (boulder.repeated) 1L else 0L,
+                color = boulder.color?.name,
+                notes = boulder.notes
+            )
+            queries.clearScoringState()
+        }
     }
 
     internal suspend fun deleteBoulder(boulderId: String) = withContext(Dispatchers.IO) {
-        queries.deleteBoulderById(boulderId)
+        queries.transaction {
+            queries.deleteBoulderById(boulderId)
+            queries.clearScoringState()
+        }
     }
 
     internal suspend fun getScoringState(): Scoring_state? = withContext(Dispatchers.IO) {

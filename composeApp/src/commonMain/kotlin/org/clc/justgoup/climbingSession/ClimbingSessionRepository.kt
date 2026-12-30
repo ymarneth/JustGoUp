@@ -57,12 +57,10 @@ internal class ClimbingSessionRepositoryImpl(
         )
 
         database.updateSession(updatedSession)
-        database.clearScoringState()
     }
 
     override suspend fun deleteSession(id: String) {
         database.deleteSession(id)
-        database.clearScoringState()
     }
 
     override suspend fun addBoulderToSession(sessionId: String, command: CreateBoulderCommand) {
@@ -77,7 +75,6 @@ internal class ClimbingSessionRepositoryImpl(
         )
 
         database.insertBoulder(sessionId, boulder)
-        database.clearScoringState()
     }
 
     override suspend fun updateBoulderInSession(boulderId: String, command: UpdateBoulderCommand) {
@@ -94,12 +91,10 @@ internal class ClimbingSessionRepositoryImpl(
         )
 
         database.updateBoulder(updatedBoulder)
-        database.clearScoringState()
     }
 
     override suspend fun deleteBoulderFromSession(boulderId: String) {
         database.deleteBoulder(boulderId)
-        database.clearScoringState()
     }
 
     override suspend fun exportAllSessions(): List<ClimbingSession> =
@@ -108,6 +103,9 @@ internal class ClimbingSessionRepositoryImpl(
     override suspend fun restoreSessions(sessions: List<ClimbingSession>): Int {
         val existingIds = database.findAllSessions().map { it.id }.toSet()
         val newSessions = sessions.excludingExistingIds(existingIds)
+
+        // Clear first, so an interrupted import cannot leave outdated points behind.
+        if (newSessions.isNotEmpty()) database.clearScoringState()
 
         newSessions.forEach { session ->
             database.insertSession(
@@ -119,7 +117,6 @@ internal class ClimbingSessionRepositoryImpl(
             session.boulders.forEach { boulder -> database.insertBoulder(session.id, boulder) }
         }
 
-        if (newSessions.isNotEmpty()) database.clearScoringState()
         return newSessions.size
     }
 }
