@@ -11,3 +11,15 @@ permissions:
 jobs:
   version:
     uses: ./.github/workflows/versioning.yml
+
+  test-android:
+    permissions:
+      contents: read
+      checks: write
+    uses: ./.github/workflows/test-android.yml
+
+  test-ios:
+    permissions:
+      contents: read
+      checks: write
+    uses: ./.github/workflows/test-ios.yml
