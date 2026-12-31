@@ -70,6 +70,10 @@ kotlin {
             implementation(libs.kotlin.test)
             implementation(libs.kotlinx.coroutines.test)
         }
+        getByName("androidHostTest").dependencies {
+            // Runs database tests against a real in-memory SQLite database.
+            implementation(libs.sqldelight.jvm)
+        }
     }
 }
 
