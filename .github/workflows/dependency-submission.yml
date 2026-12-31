@@ -30,15 +30,15 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: gradle-${{ hashFiles('gradle/wrapper/gradle-wrapper.properties') }}
-          restore-keys: gradle-
+          key: gradle-${{ runner.os }}-${{ hashFiles('gradle/wrapper/gradle-wrapper.properties', 'gradle/libs.versions.toml') }}
+          restore-keys: gradle-${{ runner.os }}-
 
       - name: Cache Kotlin/Native
         uses: actions/cache@v3
         with:
           path: ~/.konan
-          key: konan-${{ hashFiles('gradle/libs.versions.toml') }}
-          restore-keys: konan-
+          key: konan-${{ runner.os }}-${{ hashFiles('gradle/libs.versions.toml') }}
+          restore-keys: konan-${{ runner.os }}-
 
       - name: Generate and submit dependency graph
         uses: gradle/actions/dependency-submission@v4
