@@ -1,0 +1,3 @@
+-- Foreign keys used to be disabled, so deleting a session left its boulders behind. They are now enabled, but orphaned boulders could already be present
+DELETE FROM boulder
+WHERE sessionId NOT IN (SELECT id FROM climbing_session);
