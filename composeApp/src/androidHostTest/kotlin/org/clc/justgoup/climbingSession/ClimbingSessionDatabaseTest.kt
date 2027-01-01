@@ -14,6 +14,7 @@ import java.util.Properties
 import kotlin.test.AfterTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFails
 import kotlin.test.assertNotNull
 import kotlin.test.assertNull
 
@@ -54,6 +55,30 @@ class ClimbingSessionDatabaseTest {
 
         assertEquals(2, restoredCount)
         assertEquals(backup, repository.exportAllSessions())
+    }
+
+    @Test
+    fun `failed import changes nothing`() = runTest {
+        repository.restoreSessions(listOf(session("s1", "b1")))
+        database.saveScoringState(1.0, 10.0, 1, "test", null, mapOf("b1" to 10.0))
+        val before = repository.exportAllSessions()
+
+        // The last boulder reuses a duplicate id, so the import fails after s2 and part of s3 were written.
+        assertFails {
+            repository.restoreSessions(listOf(session("s2", "b2"), session("s3", "b3", "b1")))
+        }
+
+        assertEquals(before, repository.exportAllSessions())
+        assertNotNull(database.getScoringState())
+    }
+
+    @Test
+    fun `successful import clears the saved points`() = runTest {
+        database.saveScoringState(1.0, 10.0, 1, "test", null, emptyMap())
+
+        repository.restoreSessions(listOf(session("s1", "b1")))
+
+        assertNull(database.getScoringState())
     }
 
     @Test

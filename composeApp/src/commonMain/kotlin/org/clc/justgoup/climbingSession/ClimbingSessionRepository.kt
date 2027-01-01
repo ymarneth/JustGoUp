@@ -104,18 +104,7 @@ internal class ClimbingSessionRepositoryImpl(
         val existingIds = database.findAllSessions().map { it.id }.toSet()
         val newSessions = sessions.excludingExistingIds(existingIds)
 
-        // Clear first, so an interrupted import cannot leave outdated points behind.
-        if (newSessions.isNotEmpty()) database.clearScoringState()
-
-        newSessions.forEach { session ->
-            database.insertSession(
-                id = session.id,
-                location = session.location,
-                startTime = session.startTime,
-                notes = session.notes
-            )
-            session.boulders.forEach { boulder -> database.insertBoulder(session.id, boulder) }
-        }
+        if (newSessions.isNotEmpty()) database.insertSessions(newSessions)
 
         return newSessions.size
     }
